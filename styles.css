@@ -97,3 +97,54 @@
  .poster-title-row h2{font-size:23pt}.poster-book{font-size:10pt}
  @page{size:A3 landscape;margin:8mm}
 }
+
+/* Book-ordered subheading notes: the primary chapter study interface */
+.chapter-sheet-intro{position:relative;z-index:1;margin:0 0 14px;padding:12px 15px;border:1.5px solid #cbb7df;border-radius:13px;background:#f7f0fb}
+.chapter-sheet-intro b{display:block;margin-bottom:5px;color:#74528e;font:900 12px 'Segoe Print','Comic Sans MS',cursive;letter-spacing:.06em}
+.chapter-sheet-intro p{margin:0;color:#2c3430;font:600 13px/1.5 'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.subheading-sheet-title{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;margin:16px 0 10px;padding:8px 12px;border-radius:10px;background:#f7e8c8;border:1.5px solid #e2c88e;color:#574528;font:900 13px 'Segoe Print','Comic Sans MS',cursive}
+.subheading-sheet-title small{font:800 9px Arial,sans-serif;letter-spacing:.08em}
+.subheading-sheet-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+.subheading-card{min-width:0;padding:10px 11px 11px;border:1.5px solid;border-radius:12px;break-inside:avoid}
+.subheading-card.lavender{background:#f4ecfb;border-color:#d9c6ec}
+.subheading-card.mint{background:#edf7ed;border-color:#c6e2ca}
+.subheading-card.peach{background:#fff1e1;border-color:#efd1ad}
+.subheading-card.yellow{background:#fff9df;border-color:#eee0a2}
+.subheading-card.blue{background:#edf4fb;border-color:#c5d8ed}
+.subheading-card.rose{background:#fbedf1;border-color:#edcbd6}
+.subheading-card-head{display:flex;align-items:flex-start;gap:7px;margin:0 0 7px;padding-bottom:6px;border-bottom:1px dashed #7a777355}
+.subheading-card-head span{display:grid;place-items:center;flex:0 0 25px;height:25px;border:1.5px solid #75608b;border-radius:50%;background:#ffffffb8;color:#57446d;font:900 10px 'Segoe Print','Comic Sans MS',cursive}
+.subheading-card h3{margin:1px 0 0;color:#252b28;font:900 12px/1.25 'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.subheading-card ul{margin:0;padding-left:17px}
+.subheading-card li,.subheading-card p{margin:0 0 6px;color:#2e3731;font:600 11.5px/1.43 'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.subheading-card li:last-child,.subheading-card p:last-child{margin-bottom:0}
+.subheading-card .section-focus{color:#65716a;font-style:italic}
+.chapter-sheet-bottom-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:13px}
+.sheet-summary-card{padding:12px;border:1.5px solid #ddd;border-radius:12px;break-inside:avoid}
+.sheet-summary-card.peach{background:#fff1e1;border-color:#efd1ad}
+.sheet-summary-card.rose{background:#fbedf1;border-color:#edcbd6}
+.sheet-summary-card.lilac{background:#f2efff;border-color:#c9c0ec}
+.sheet-summary-card.plain{background:#fffefa;border-color:#dedbd2}
+.sheet-summary-card h3{margin:0 0 7px;color:#2a312d;font:900 12px 'Segoe Print','Comic Sans MS',cursive}
+.sheet-summary-card p,.sheet-summary-card li{margin:0 0 5px;color:#2e3731;font:600 11.5px/1.45 'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.sheet-summary-card ul,.sheet-summary-card ol{margin:0;padding-left:18px}
+.sheet-source{position:relative;z-index:1}
+@media(max-width:1000px){.subheading-sheet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.subheading-sheet-grid,.chapter-sheet-bottom-grid{grid-template-columns:1fr}.subheading-sheet-title{align-items:flex-start;flex-direction:column}}
+@media print{
+ .subheading-sheet-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:3mm}
+ .subheading-card{padding:2.5mm}
+ .subheading-card h3{font-size:8.5pt}.subheading-card li,.subheading-card p{font-size:7.5pt;line-height:1.25}
+ .chapter-sheet-bottom-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm}
+ .sheet-summary-card{padding:3mm}
+ .sheet-summary-card p,.sheet-summary-card li{font-size:8pt}
+ .poster-title-row h2{font-size:19pt}
+ @page{size:A3 landscape;margin:7mm}
+}
+
+.chapter-subheading-preview{margin-top:8px;padding:7px 9px;border-radius:8px;background:#f7f4ee;border:1px solid #e4ded2}
+.chapter-subheading-preview summary{cursor:pointer;font-size:11px;font-weight:800;color:#52665b}
+.chapter-subheading-preview ol{margin:7px 0 2px;padding-left:20px;columns:2;column-gap:24px}
+.chapter-subheading-preview li{font-size:11px;line-height:1.4;margin-bottom:4px;break-inside:avoid}
+.chapter-row .page-ref{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.chapter-row .mini-btn{font-size:10px;padding:5px 7px}

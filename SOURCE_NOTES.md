@@ -1,18 +1,49 @@
-# Source and editorial notes — Version 3
+# Source and editorial notes — self-study build
 
 ## Core book
-R.S. Sharma, *India's Ancient Past*, Oxford University Press. The uploaded PDF is image-based; its contents pages were used to map 33 chapter headings and printed starting pages.
+R.S. Sharma, *India's Ancient Past*, Oxford University Press. The user's uploaded PDF is image-based and has 438 PDF pages. Its Contents pages (PDF pages 10–14) were rendered and read with OCR for the chapter outline.
 
-## Source-derived book metadata
-- Book title, author and publisher.
-- Chapter names, chapter order and printed starting-page references.
-- Broad topical coverage inferred from chapter headings.
+## Source-derived book structure
+- 33 chapter titles and chapter sequence.
+- Printed starting page references.
+- 273 chapter subheadings in their listed order.
+- The chapter selector, chapter map and visual revision sheets now follow those subheadings rather than arranging the chapter material under broad themes.
+- Chapter 27's printed starting page is 258 as shown in the Contents page.
+- Chapter 33's title follows the Contents wording: “Legacy in Science and Civilization”.
 
-## Original analytical synthesis
-All 33 chapter deep dives are original study scaffolds, not chapter summaries or quotations. Each includes a core question, concepts to track, a method for decoding the chapter, a Prelims lens, a Mains lens and a caution against overclaiming. The uploaded PDF's main text is image-based and not machine-readable in this workflow; these guides are therefore not claimed to capture every argument or example in Sharma's prose.
+## Explanatory notes and source limitations
+The uploaded PDF's main text is scanned. Full, reliable OCR of all 438 PDF pages has not been completed. Chapter 13's explanatory notes were cross-checked against OCR of the corresponding printed pages 117–129 and the user's visual reference. For the remaining chapters, the visual revision sheets combine:
+1. The book's exact subheading sequence.
+2. Existing chapter-level revision points and analytical cautions.
+3. Supplementary guided lessons and UPSC-oriented synthesis.
+
+These are designed as a standalone learning aid, but are not claimed to be exhaustive page-by-page summaries of Sharma's prose. Where a subheading has no dedicated extracted bullet, the sheet retains the original heading and gives a study focus; related guided lessons and evidence tools should be used to deepen it. Do not treat the presence of a subheading as proof that the website has reproduced every example or argument from the book.
+
+## Atlas methodology and limitations
+The atlas uses OpenStreetMap tiles as the modern geographic basemap. It plots named site / locality point locators, not archaeological footprints or ancient kingdom boundaries.
+- UNESCO property coordinates are used for Mohenjo-daro, Dholavira, Sanchi, Taxila and Nalanda where available.
+- Lothal coordinates are taken from the Government of India's / UNESCO Tentative List record.
+- Adichanallur's location is supported by the ASI excavation report.
+- Burzahom is supported by the National Monuments Authority record.
+- Chirand uses the Getty Thesaurus of Geographic Names locality coordinate.
+- Rakhigarhi uses Haryana government archaeology material for site identification; its displayed pin is an approximate site-complex locator.
+- Other locations are approximate published site / town locators, explicitly marked approximate in the interface. The map does not imply survey-grade precision.
+- No political boundary of an ancient kingdom, janapada or empire is drawn as an exact modern polygon.
+
+Key references:
+- UNESCO Mohenjo-daro map: https://whc.unesco.org/en/list/0138/maps/
+- UNESCO Dholavira map: https://whc.unesco.org/en/list/1645/maps/
+- UNESCO Taxila map: https://whc.unesco.org/en/list/0139/maps/
+- UNESCO Sanchi map: https://whc.unesco.org/en/list/524/maps/
+- UNESCO Nalanda map: https://whc.unesco.org/en/list/1502/maps/
+- Lothal Tentative List: https://whc.unesco.org/en/tentativelists/5918/
+- Adichanallur ASI excavation report: https://asi.nic.in/pdf/Adichchanallur-Excavation-Report.pdf
+- Burzahom NMA record: https://www.nma.gov.in/showfile.php?lang=1&level=1&lid=1529&ls_id=1251&nma_type=0
+- Rakhigarhi Haryana archaeology record: https://archaeology.haryana.gov.in/sites/default/files/site-docs/Heritage-Monuments-and-Sites-of-Haryana.pdf
+- Chirand Getty locality record: https://www.getty.edu/vow/TGNFullDisplay?english=N&find=E%2A&nation=&place=capital&subjectid=8697428
 
 ## PYQ provenance
-The app includes 11 paraphrased topic records from 2021, 2023, 2024 and 2025. They are cross-referenced against MaargX UPSC's Ancient History PYQ index and its subject pages:
+The app includes 11 paraphrased topic records from 2021, 2023, 2024 and 2025. They are cross-referenced against MaargX UPSC's Ancient History PYQ index and subject pages:
 - https://maargxupsc.com/previous-year-upsc-questions/ancient-history/
 - https://maargxupsc.com/previous-year-upsc-questions/ancient-history/history-of-mauryan-age/
 - https://maargxupsc.com/previous-year-upsc-questions/ancient-history/history-of-the-vedic-period/
@@ -22,24 +53,11 @@ The app includes 11 paraphrased topic records from 2021, 2023, 2024 and 2025. Th
 Official UPSC question-paper archive:
 - https://www.upsc.gov.in/exam-documents/question-papers/
 
-The prompts are paraphrased rather than reproducing full question text. Answers are indexed from the secondary cross-reference and must be checked against the original paper and official final answer key. The 11 records are a curated starter set, not a complete transcription of all Ancient History PYQs. A secondary index reports a broader collection of 82 questions from 1995–2025, but this project does not claim to contain all 82.
-
-## Chronology and map
-Date ranges are broad orientation ranges and vary by region and scholarly interpretation. Map coordinates are approximate study locators; the plotted land silhouette is schematic and must not be used for precise geographic measurement or boundary claims.
+The 11 records are a curated starter set, not a complete transcription of all Ancient History PYQs. Verify the original question and official final answer key.
 
 ## Accuracy safeguards
 - Harappan, Vedic, second urbanisation, imperial formations and early-medieval transitions are not forced into one uniform all-India sequence.
 - Archaeological, epigraphic, numismatic and literary evidence have different strengths and limits.
+- Prescriptive texts are not treated as straightforward descriptions of everyday social practice.
 - No practice question is represented as an actual UPSC PYQ.
 - Verify disputed interpretations and exact dates against academic publications and official archaeological sources.
-
-
-## Chapter-wise revision sheets (final build)
-The Chapter Notes view contains one printable revision sheet for each of the book's 33 chapters. The chapter names and printed starting pages follow the uploaded book's contents pages. Chapter 13's key claims were cross-checked against OCR of the corresponding uploaded pages (printed pp. 117–129). The remaining sheets are original UPSC-oriented study syntheses aligned to chapter titles and broad historical scholarship; they are not presented as direct extraction or a full summary of Sharma's prose. Where a sheet makes a broad claim or gives a debated interpretation, consult the chapter and additional primary/academic sources before using it as a definitive fact.
-
-The PYQ module contains 11 paraphrased, curated records only. It is not a complete PYQ database. Check original papers and final answer keys in the official UPSC archive.
-
-## Final build: study modules and scope
-The final build includes a chapter-wise notes view with 33 separate printable sheets and a 33-question original Prelims practice set. The practice questions are authored for revision and are not actual UPSC questions. The PYQ index contains 11 curated paraphrased records only and must not be described as exhaustive. Official paper verification should be done through the UPSC question-paper archive.
-
-Official reference portals linked in the website: UPSC question-paper archive, Archaeological Survey of India, NCERT ePathshala and UNESCO World Heritage List. These links are reference starting points; the website does not scrape or continuously update their contents.
