@@ -1,27 +1,25 @@
-ANCIENT INDIA — UPSC HISTORY LEARNING STUDIO
-=============================================
+ANCIENT INDIA — COMPLETE UPSC LEARNING STUDIO
+================================================
 
-Open index.html in a modern browser. No server or installation is required.
+Open index.html in a modern browser. No server is required.
 
-Included modules
-- Overview dashboard
-- Chronology of the Later Vedic phase
-- Chapter 13 concept-first notes
-- Two original schematic historical-geography maps
-- PYQ year index for 2011–2026 with official UPSC paper archive links
-- Interactive Prelims practice set with locally saved score
-- Personal notebook with local browser storage and TXT export
-- Personal PDF viewer (select your own R.S. Sharma PDF from your device)
+Book coverage:
+- All 33 chapters from R.S. Sharma, India's Ancient Past.
+- Chapter titles and subtopic headings transcribed from the uploaded book's Contents pages.
+- Printed page references included in the chapter navigator.
+- Searchable chapter index, historical atlas, broad chronology, PYQ year navigation,
+  notebook, local PDF reader and a Chapter 13 pilot MCQ set.
 
-Source and accuracy notes
-- Main source: R.S. Sharma, India's Ancient Past, Chapter 13, "The Later Vedic Phase: Transition to State and Social Orders", beginning at printed page 117 in the uploaded edition.
-- Chapter notes are paraphrased and condensed; they are not a reproduction of the book.
-- The generated illustration is an educational reconstruction, not an archaeological photograph.
-- Maps are original explanatory schematics, not to scale and not representations of exact ancient political boundaries.
-- Chronological dates are approximate; traditional or debated dates are labelled as such.
-- PYQ page is an index, not a complete transcription of every paper. Official UPSC question papers are the authority. Some years are marked as archive-only where topic mapping has not been verified.
-- The full copyrighted R.S. Sharma book is intentionally not included in this site package. Use the PDF viewer to open your own copy.
-
-Local storage
-- Notebook and quiz score are stored in this browser on this device.
-- Clearing browser site data may remove them. Use Export .txt to back up notes.
+Important scope/accuracy notes:
+- All 33 chapters are indexed. The chapter-specific detailed explanatory notes and
+  MCQ banks are NOT yet complete for all 33 chapters. Chapter 13 is the detailed pilot.
+- The chapter topic lists follow the uploaded book's Contents pages. The source PDF is
+  scanned; the TOC has been transcribed from those pages.
+- The atlas images are original explanatory schematics, not archaeological survey maps,
+  not to scale and not claims of exact ancient borders.
+- PYQ index currently links to the official UPSC archive by year. It does not claim
+  complete question-level/topic-level tagging. Exact questions and answer keys must be
+  verified before marking a topic as mapped.
+- The copyrighted R.S. Sharma book is not bundled or redistributed. Use the PDF reader
+  to select your own copy.
+- Notebook and quiz score use local browser storage. Export notes to keep a backup.
