@@ -1,0 +1,2147 @@
+{
+  "book": {
+    "title": "India's Ancient Past",
+    "author": "R.S. Sharma",
+    "publisher": "Oxford University Press",
+    "edition_note": "Uploaded PDF shows revised edition, 2019 impression; chapter headings and starting pages follow its contents pages.",
+    "source_file": "133846India’s Ancient Past R.S Sharma.pdf",
+    "copyright_note": "This study tool uses chapter metadata and original analytical explanations; it does not reproduce the book's prose."
+  },
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The Significance of Ancient Indian History",
+      "start_page": 1,
+      "cluster": "Foundations",
+      "study_question": "Why study ancient history; unity, diversity, chronology and relevance of the past.",
+      "deep_dive": {
+        "core_question": "What makes ancient history reconstructable?",
+        "concepts": "Archaeological context; chronology; continuity and change; regional diversity; limits of evidence.",
+        "decode": "Distinguish material remains from historical interpretation; use multiple independent evidence classes.",
+        "prelims_lens": "Historical method; source criticism; chronology.",
+        "mains_lens": "Explain how historians reconstruct the past from incomplete evidence.",
+        "caution": "Do not assume that the surviving record is complete or socially representative."
+      }
+    },
+    {
+      "number": 2,
+      "title": "Modern Historians of Ancient India",
+      "start_page": 6,
+      "cluster": "Foundations",
+      "study_question": "Colonial, nationalist, materialist and communal approaches; how historical interpretations are made.",
+      "deep_dive": {
+        "core_question": "How do historians' frameworks shape the questions they ask?",
+        "concepts": "Colonial and orientalist approaches; nationalist interpretations; materialist analysis; debates over identity and social change.",
+        "decode": "Compare an interpretation's assumptions, evidence base and explanatory power rather than memorising labels.",
+        "prelims_lens": "Historiography; historical materialism; colonial knowledge production.",
+        "mains_lens": "Discuss how historical interpretations change with new evidence and methods.",
+        "caution": "Avoid reducing historians to caricatures or treating one school as the only valid method."
+      }
+    },
+    {
+      "number": 3,
+      "title": "Nature of Sources and Historical Construction",
+      "start_page": 14,
+      "cluster": "Foundations",
+      "study_question": "Material remains, coins, inscriptions, literary sources, foreign accounts and historical method.",
+      "deep_dive": {
+        "core_question": "Which source can answer which question?",
+        "concepts": "Archaeology; inscriptions; coins; literary traditions; foreign accounts; scientific dating and environmental evidence.",
+        "decode": "Triangulate evidence; ask about date, provenance, genre, audience, purpose and preservation.",
+        "prelims_lens": "Epigraphy; numismatics; palaeography; archaeology; textual criticism.",
+        "mains_lens": "Assess the strengths and limitations of literary and archaeological sources.",
+        "caution": "A source's silence is not proof that an event or institution did not exist."
+      }
+    },
+    {
+      "number": 4,
+      "title": "Geographical Setting",
+      "start_page": 31,
+      "cluster": "Foundations",
+      "study_question": "Monsoon, rivers, northern frontiers, resources and cultural contacts.",
+      "deep_dive": {
+        "core_question": "How does geography create possibilities without determining outcomes?",
+        "concepts": "River systems; monsoon; ecological zones; routes; passes; coastal access; resource distribution.",
+        "decode": "Connect geography to mobility, settlement, cultivation and political integration while preserving regional differences.",
+        "prelims_lens": "Environmental history; settlement geography; trade corridors.",
+        "mains_lens": "Examine the role of geographical factors in the development of early societies.",
+        "caution": "Geography is a condition, not a sufficient cause."
+      }
+    },
+    {
+      "number": 5,
+      "title": "Ecology and Environment",
+      "start_page": 40,
+      "cluster": "Foundations",
+      "study_question": "Environment, human adaptation, surroundings, settlement and ecological change.",
+      "deep_dive": {
+        "core_question": "How did ecological settings affect subsistence and settlement?",
+        "concepts": "Rainfall; soils; vegetation; river behaviour; animal and plant remains; human adaptation.",
+        "decode": "Read environmental evidence alongside settlement archaeology and technology.",
+        "prelims_lens": "Palaeoenvironment; pollen analysis; archaeobotany; zooarchaeology.",
+        "mains_lens": "Explain how environment and human agency interacted in early settlement.",
+        "caution": "Avoid projecting present-day climate and river courses unchanged into the past."
+      }
+    },
+    {
+      "number": 6,
+      "title": "The Linguistic Background",
+      "start_page": 45,
+      "cluster": "Foundations",
+      "study_question": "Language groups, linguistic families and cultural interaction.",
+      "deep_dive": {
+        "core_question": "What can language tell us about historical contact and identity?",
+        "concepts": "Language families; linguistic change; textual languages; contact and borrowing; limits of linguistic inference.",
+        "decode": "Separate linguistic relationship from race, political identity or a complete account of migration.",
+        "prelims_lens": "Historical linguistics; textual transmission; cultural interaction.",
+        "mains_lens": "Discuss language as evidence for cultural contact and historical change.",
+        "caution": "Language alone cannot identify an archaeological population or prove a single migration narrative."
+      }
+    },
+    {
+      "number": 7,
+      "title": "Human Evolution: The Old Stone Age",
+      "start_page": 50,
+      "cluster": "Early Communities",
+      "study_question": "Palaeolithic phases, tools, subsistence and early human presence.",
+      "deep_dive": {
+        "core_question": "What do stone tools reveal about early human lifeways?",
+        "concepts": "Palaeolithic tool traditions; raw materials; technology; subsistence; site context; Mesolithic transitions.",
+        "decode": "Compare tool assemblages, landscape and dating; distinguish technological labels from social stages.",
+        "prelims_lens": "Prehistory; lithic technology; hunter-gatherer adaptation.",
+        "mains_lens": "Describe the significance of prehistoric archaeological evidence.",
+        "caution": "Do not assume all regions followed one identical sequence."
+      }
+    },
+    {
+      "number": 8,
+      "title": "The Neolithic Age: First Food Producers and Animal Keepers",
+      "start_page": 58,
+      "cluster": "Early Communities",
+      "study_question": "Domestication, agriculture, village life and regional Neolithic cultures.",
+      "deep_dive": {
+        "core_question": "What changed when communities began producing food?",
+        "concepts": "Domestication; cultivation; animal keeping; storage; sedentism; craft specialisation; regional Neolithic traditions.",
+        "decode": "Treat the transition as uneven and multi-stranded; compare village evidence across regions.",
+        "prelims_lens": "Neolithic transition; food production; domestication; settlement.",
+        "mains_lens": "Assess the significance of the Neolithic transition in the Indian subcontinent.",
+        "caution": "Do not assume agriculture immediately replaced hunting and gathering."
+      }
+    },
+    {
+      "number": 9,
+      "title": "Chalcolithic Cultures",
+      "start_page": 63,
+      "cluster": "Early Communities",
+      "study_question": "Copper-stone cultures, settlement patterns and regional variation.",
+      "deep_dive": {
+        "core_question": "How did copper-stone communities organise production and settlement?",
+        "concepts": "Copper and stone tools; pottery; village settlement; agriculture; craft; burial practices; regional cultures.",
+        "decode": "Compare regional assemblages rather than treating Chalcolithic culture as a single uniform civilisation.",
+        "prelims_lens": "Chalcolithic; regional archaeology; craft production.",
+        "mains_lens": "Explain the regional character of Chalcolithic cultures.",
+        "caution": "Avoid forcing a single pan-Indian chronology onto diverse cultural sequences."
+      }
+    },
+    {
+      "number": 10,
+      "title": "Harappan Culture: Bronze Age Urbanisation in the Indus Valley",
+      "start_page": 74,
+      "cluster": "Harappan & Vedic",
+      "study_question": "Urbanisation, town planning, agriculture, crafts, trade, social organisation and decline.",
+      "deep_dive": {
+        "core_question": "How did the Harappan world function as an urban system?",
+        "concepts": "Settlement hierarchy; town planning; drainage; craft production; weights; seals; exchange; agriculture; script; regional phases.",
+        "decode": "Move from artefact description to system-level questions: standardisation, coordination, production and exchange.",
+        "prelims_lens": "Urbanism; craft specialisation; trade; archaeological inference; undeciphered script.",
+        "mains_lens": "Discuss the distinctive features of Harappan urbanism and the limits of reconstructing its polity.",
+        "caution": "Do not claim a deciphered script, a known king or a proven single cause of decline."
+      }
+    },
+    {
+      "number": 11,
+      "title": "Identity of Aryan Culture",
+      "start_page": 94,
+      "cluster": "Harappan & Vedic",
+      "study_question": "Texts, language, identity debates and reconstruction of early Vedic culture.",
+      "deep_dive": {
+        "core_question": "How should early Indo-Aryan / Vedic identity be investigated?",
+        "concepts": "Textual traditions; language; archaeology; chronology; migration and interaction debates.",
+        "decode": "Separate textual evidence, linguistic evidence and archaeological evidence; state what each can independently establish.",
+        "prelims_lens": "Vedic texts; historical linguistics; identity debates.",
+        "mains_lens": "Evaluate the use of Vedic literature for reconstructing early Indian history.",
+        "caution": "Do not equate a textual label automatically with a biological or archaeological population."
+      }
+    },
+    {
+      "number": 12,
+      "title": "The Age of the Rig Veda",
+      "start_page": 106,
+      "cluster": "Harappan & Vedic",
+      "study_question": "Rigvedic polity, economy, society, religion and pastoral life.",
+      "deep_dive": {
+        "core_question": "What does the Rigvedic corpus suggest about its social world?",
+        "concepts": "Pastoral and mixed subsistence; cattle; kinship; political assemblies and leadership; ritual and deities; river references.",
+        "decode": "Read hymns as composed texts with ritual and poetic purposes; compare internal layers cautiously.",
+        "prelims_lens": "Rigveda; jana; vis; sabha; samiti; pastoral economy.",
+        "mains_lens": "Describe features of early Vedic society and polity using textual evidence.",
+        "caution": "Do not treat the Rigveda as a census or uniform description of the entire subcontinent."
+      }
+    },
+    {
+      "number": 13,
+      "title": "The Later Vedic Phase: Transition to State and Social Orders",
+      "start_page": 117,
+      "cluster": "Harappan & Vedic",
+      "study_question": "Agrarian expansion, iron, territoriality and changing social orders.",
+      "deep_dive": {
+        "core_question": "How did later Vedic society and polity change?",
+        "concepts": "Agrarian expansion; territorial concepts; iron in some regions; ritual authority; social stratification; changing political institutions.",
+        "decode": "Connect production and settlement change with political authority and social differentiation.",
+        "prelims_lens": "Later Vedic texts; iron; jana to janapada; varna.",
+        "mains_lens": "Analyse the transition from early Vedic to later Vedic society.",
+        "caution": "Avoid a simplistic claim that iron alone caused state formation."
+      }
+    },
+    {
+      "number": 14,
+      "title": "Jainism and Buddhism",
+      "start_page": 130,
+      "cluster": "Religions & Ideas",
+      "study_question": "Historical context, doctrines, institutions, patronage and spread.",
+      "deep_dive": {
+        "core_question": "Why did new religious and philosophical movements emerge?",
+        "concepts": "Shifts in social and economic life; ritual debates; renunciation; ethical teachings; monastic institutions; patronage.",
+        "decode": "Compare Jain and Buddhist traditions in context; distinguish doctrine, organisation and later institutional development.",
+        "prelims_lens": "Tirthankara; Buddha; sangha; ahimsa; karma; moksha/nirvana.",
+        "mains_lens": "Explain the emergence and spread of Buddhism and Jainism in their historical context.",
+        "caution": "Do not reduce either tradition's emergence to a single economic or anti-ritual cause."
+      }
+    },
+    {
+      "number": 15,
+      "title": "Territorial States and the Rise of Magadha",
+      "start_page": 145,
+      "cluster": "States & Empires",
+      "study_question": "Mahajanapadas, state formation, urbanisation and Magadhan expansion.",
+      "deep_dive": {
+        "core_question": "Why did territorial states emerge and why did Magadha expand?",
+        "concepts": "Mahajanapadas; janapada; gana-sangha; agrarian base; river routes; resources; warfare; political leadership.",
+        "decode": "Evaluate multiple explanations for Magadha's rise and compare monarchical and non-monarchical polities.",
+        "prelims_lens": "Mahajanapadas; Magadha; gana-sangha; second urbanisation.",
+        "mains_lens": "Discuss the factors behind the rise of Magadha.",
+        "caution": "Avoid attributing Magadha's success to one resource or one ruler alone."
+      }
+    },
+    {
+      "number": 16,
+      "title": "Iranian and Macedonian Invasions",
+      "start_page": 153,
+      "cluster": "States & Empires",
+      "study_question": "North-western contacts, political consequences and source perspectives.",
+      "deep_dive": {
+        "core_question": "How did north-western contacts affect the subcontinent?",
+        "concepts": "Achaemenid and Macedonian encounters; frontier zones; political consequences; routes; cultural and administrative contacts.",
+        "decode": "Distinguish direct conquest, diplomatic contact, trade and longer-term cultural transmission.",
+        "prelims_lens": "Achaemenids; Alexander; north-western frontier.",
+        "mains_lens": "Assess the significance of north-western contacts in ancient Indian history.",
+        "caution": "Do not overstate the scale or uniformity of external influence."
+      }
+    },
+    {
+      "number": 17,
+      "title": "State Structure and the Varna System in the Age of the Buddha",
+      "start_page": 158,
+      "cluster": "States & Empires",
+      "study_question": "Second urbanisation, economy, administration and social order.",
+      "deep_dive": {
+        "core_question": "How were economy and social order connected in the age of the Buddha?",
+        "concepts": "Urban centres; merchants; crafts; agriculture; monetisation; taxation; varna and social debate; renunciant communities.",
+        "decode": "Relate changing production and exchange to new social groups and intellectual movements.",
+        "prelims_lens": "Shreni; gahapati; setthi; punch-marked coins; varna.",
+        "mains_lens": "Explain the social and economic setting of the sixth century BCE.",
+        "caution": "Do not treat textual social categories as fixed descriptions of every locality."
+      }
+    },
+    {
+      "number": 18,
+      "title": "The Maurya Age",
+      "start_page": 170,
+      "cluster": "States & Empires",
+      "study_question": "Chandragupta, imperial organisation, Ashoka, inscriptions and dhamma.",
+      "deep_dive": {
+        "core_question": "How should the Mauryan state be reconstructed?",
+        "concepts": "Imperial expansion; officials; revenue; army; roads; inscriptions; Arthashastra; Greek accounts; regional variation.",
+        "decode": "Compare normative prescriptions with inscriptions and other evidence; distinguish royal claims from administrative practice.",
+        "prelims_lens": "Ashoka; dhamma; edicts; mahamattas; rajuka; pradeshika; Arthashastra.",
+        "mains_lens": "Examine the nature and extent of Mauryan administration.",
+        "caution": "Do not assume a perfectly uniform centralised state across all regions."
+      }
+    },
+    {
+      "number": 19,
+      "title": "The Significance of the Maurya Rule",
+      "start_page": 179,
+      "cluster": "States & Empires",
+      "study_question": "State control, economy, art, architecture, decline and historical legacy.",
+      "deep_dive": {
+        "core_question": "What was historically significant about Mauryan rule?",
+        "concepts": "Imperial scale; political integration; inscriptions; material culture; economy; Ashokan dhamma; post-Mauryan transitions.",
+        "decode": "Assess both integration and limits; distinguish Ashoka's ethical policy from a simple state religion.",
+        "prelims_lens": "Imperial integration; edicts; pillars; stupas; dhamma.",
+        "mains_lens": "Evaluate the significance and legacy of Mauryan rule.",
+        "caution": "Avoid equating imperial reach with complete cultural or administrative uniformity."
+      }
+    },
+    {
+      "number": 20,
+      "title": "Central Asian Contact and Cultural Impact",
+      "start_page": 190,
+      "cluster": "Regional Worlds",
+      "study_question": "Indo-Greeks, Shakas, Kushanas, trade, coinage and cultural exchange.",
+      "deep_dive": {
+        "core_question": "How did Central Asian contacts reshape regional histories?",
+        "concepts": "Indo-Greeks; Shakas; Parthians; Kushanas; coinage; trade; political legitimacy; religious and artistic interaction.",
+        "decode": "Track interaction through material evidence, not just dynastic succession.",
+        "prelims_lens": "Kanishka; Gandhara; Mathura; coinage; Silk Routes.",
+        "mains_lens": "Discuss the cultural and economic consequences of Central Asian contacts.",
+        "caution": "Avoid describing cultural exchange as a one-way process."
+      }
+    },
+    {
+      "number": 21,
+      "title": "The Satavahana Phase",
+      "start_page": 203,
+      "cluster": "Regional Worlds",
+      "study_question": "Deccan polity, economy, social organisation, religion and language.",
+      "deep_dive": {
+        "core_question": "How did the Satavahanas organise Deccan power and economy?",
+        "concepts": "Regional polity; inscriptions; Prakrit; land and donations; trade routes; ports; craft and religious patronage.",
+        "decode": "Use inscriptions and coinage to connect political authority with regional networks.",
+        "prelims_lens": "Satavahana; Deccan; Prakrit inscriptions; guilds; trade.",
+        "mains_lens": "Assess the role of Satavahanas in the history of the Deccan.",
+        "caution": "Avoid treating the Deccan as peripheral to wider ancient networks."
+      }
+    },
+    {
+      "number": 22,
+      "title": "The Dawn of History in the Deep South",
+      "start_page": 211,
+      "cluster": "Regional Worlds",
+      "study_question": "Tamilakam, Sangam literature, social formations and early historic exchange.",
+      "deep_dive": {
+        "core_question": "What do Sangam sources reveal about early historic Tamilakam?",
+        "concepts": "Chera, Chola and Pandya traditions; ecological landscapes; ports; warfare; exchange; poetry and social categories.",
+        "decode": "Read literary conventions alongside archaeology, inscriptions and external trade evidence.",
+        "prelims_lens": "Sangam literature; tinai; Tamilakam; ports; Roman trade.",
+        "mains_lens": "Discuss the social and economic life of early historic South India.",
+        "caution": "Do not read poetic landscapes as literal administrative maps."
+      }
+    },
+    {
+      "number": 23,
+      "title": "Crafts, Commerce, and Urban Growth (200 BC–AD 250)",
+      "start_page": 221,
+      "cluster": "Regional Worlds",
+      "study_question": "Craft production, merchants, trade routes, towns and monetisation.",
+      "deep_dive": {
+        "core_question": "How did craft and commerce connect regions?",
+        "concepts": "Craft production; merchants; guilds; routes; ports; coins; inland and maritime exchange.",
+        "decode": "Trace the chain from producer to merchant, transport corridor, market and political authority.",
+        "prelims_lens": "Shreni; nigama; port; coinage; Indian Ocean trade.",
+        "mains_lens": "Explain the relationship between trade, urban centres and craft production.",
+        "caution": "Do not use coin finds as a direct measure of total trade volume."
+      }
+    },
+    {
+      "number": 24,
+      "title": "Rise and Growth of the Gupta Empire",
+      "start_page": 231,
+      "cluster": "Regional Worlds",
+      "study_question": "Imperial expansion, political structure and regional relationships.",
+      "deep_dive": {
+        "core_question": "How did Gupta power expand and what held it together?",
+        "concepts": "Dynastic consolidation; alliances; campaigns; inscriptions; land and local power; regional relationships.",
+        "decode": "Read royal eulogies critically and distinguish political claims from directly controlled territory.",
+        "prelims_lens": "Prashasti; Samudragupta; Chandragupta II; Allahabad pillar inscription.",
+        "mains_lens": "Examine the expansion and nature of Gupta political power.",
+        "caution": "Do not infer uniform direct administration from a ruler's claimed conquests."
+      }
+    },
+    {
+      "number": 25,
+      "title": "Life in the Gupta Age",
+      "start_page": 237,
+      "cluster": "Regional Worlds",
+      "study_question": "Administration, economy, society, religion, literature, science and technology.",
+      "deep_dive": {
+        "core_question": "How should life in the Gupta age be evaluated?",
+        "concepts": "Political structures; land and labour; trade; coinage; religion; literature; science; art; social relations.",
+        "decode": "Avoid a single 'golden age' verdict; compare elite cultural achievements with social and economic evidence.",
+        "prelims_lens": "Fa-hien; inscriptions; coins; Sanskrit literature; land measures.",
+        "mains_lens": "Assess major developments and limitations of the Gupta age.",
+        "caution": "Do not generalise elite literary evidence to all social groups."
+      }
+    },
+    {
+      "number": 26,
+      "title": "Spread of Civilization in Eastern India",
+      "start_page": 250,
+      "cluster": "Regional Worlds",
+      "study_question": "Regional processes and spread of agrarian and cultural formations.",
+      "deep_dive": {
+        "core_question": "How did eastern India enter wider agrarian and political networks?",
+        "concepts": "Regional settlement; agriculture; political expansion; religious institutions; inscriptions and material culture.",
+        "decode": "Look for region-specific pathways rather than assuming diffusion from one centre.",
+        "prelims_lens": "Eastern India; regional state formation; agrarian expansion.",
+        "mains_lens": "Explain the spread of early historic and agrarian formations in eastern India.",
+        "caution": "Avoid treating 'civilisation spread' as a simple one-way process."
+      }
+    },
+    {
+      "number": 27,
+      "title": "Harsha and His Times",
+      "start_page": 255,
+      "cluster": "Regional Worlds",
+      "study_question": "Political organisation, administration, Buddhism and Nalanda.",
+      "deep_dive": {
+        "core_question": "How did Harsha's political world operate?",
+        "concepts": "Pushyabhutis; political alliances; warfare; religious patronage; accounts of Xuanzang; inscriptions and literary sources.",
+        "decode": "Compare courtly and foreign accounts; ask what each author could observe and why they wrote.",
+        "prelims_lens": "Harsha; Banabhatta; Xuanzang; Kannauj; Nalanda.",
+        "mains_lens": "Discuss the political and cultural conditions under Harsha.",
+        "caution": "Do not take court literature or travel accounts as neutral, complete descriptions."
+      }
+    },
+    {
+      "number": 28,
+      "title": "Brahmanization, Rural Expansion, and Peasant Protest in the Peninsula",
+      "start_page": 265,
+      "cluster": "Early Medieval Transitions",
+      "study_question": "Land grants, agrarian expansion, temples, social change and resistance.",
+      "deep_dive": {
+        "core_question": "How did land grants and agrarian expansion transform peninsular society?",
+        "concepts": "Land grants; Brahmanical institutions; cultivators; intermediaries; temples; local power; peasant resistance.",
+        "decode": "Trace the rights transferred and the social relations created; compare regions and grant formulas.",
+        "prelims_lens": "Brahmadeya; agrahara; land grants; agrarian expansion.",
+        "mains_lens": "Analyse the relationship between land grants, rural expansion and social change.",
+        "caution": "Do not assume every grant transferred identical rights or caused the same social outcome."
+      }
+    },
+    {
+      "number": 29,
+      "title": "Developments in Philosophy",
+      "start_page": 276,
+      "cluster": "Religions & Ideas",
+      "study_question": "Schools of thought, philosophical debates and materialist traditions.",
+      "deep_dive": {
+        "core_question": "What were the major philosophical debates and how did they evolve?",
+        "concepts": "Schools and debates; self, reality, knowledge, causation, liberation; interaction among traditions.",
+        "decode": "Organise by central philosophical problem and method rather than memorising names alone.",
+        "prelims_lens": "Darshana; Upanishadic thought; Buddhist and Jain philosophy; materialist traditions.",
+        "mains_lens": "Discuss major currents in ancient Indian philosophical thought.",
+        "caution": "Do not collapse distinct schools into one timeless system."
+      }
+    },
+    {
+      "number": 30,
+      "title": "Cultural Interaction with Asian Countries",
+      "start_page": 281,
+      "cluster": "Regional Worlds",
+      "study_question": "Religious, commercial and cultural connections across Asia.",
+      "deep_dive": {
+        "core_question": "How did ideas and institutions travel across Asia?",
+        "concepts": "Pilgrimage; trade; translation; monastic networks; texts; art; patronage; maritime routes.",
+        "decode": "Track movement and local adaptation; distinguish transmission from identical replication.",
+        "prelims_lens": "Buddhism; Sanskrit; maritime exchange; Southeast Asian polities.",
+        "mains_lens": "Assess India's cultural contacts with Asian regions.",
+        "caution": "Avoid describing neighbouring societies as passive recipients."
+      }
+    },
+    {
+      "number": 31,
+      "title": "From Ancient to Medieval",
+      "start_page": 287,
+      "cluster": "Early Medieval Transitions",
+      "study_question": "Transitions, regionalisation, agrarian change and historiographical debate.",
+      "deep_dive": {
+        "core_question": "What does the transition from ancient to medieval mean?",
+        "concepts": "Regional polities; agrarian change; land grants; temple institutions; social stratification; changing trade patterns.",
+        "decode": "Treat transition as uneven and region-specific rather than a single date or sudden collapse.",
+        "prelims_lens": "Early medieval; regionalisation; agrarian expansion; state formation.",
+        "mains_lens": "Explain the major features of transition in early medieval India.",
+        "caution": "Do not assume all regions changed at the same time or in the same way."
+      }
+    },
+    {
+      "number": 32,
+      "title": "Sequence of Social Changes",
+      "start_page": 299,
+      "cluster": "Early Medieval Transitions",
+      "study_question": "Long-term changes in tribes, peasants, caste, production and polity.",
+      "deep_dive": {
+        "core_question": "How did long-term social relations change?",
+        "concepts": "Tribe and peasant communities; caste and jati; labour; gender; land; religious institutions; political power.",
+        "decode": "Track changes in access to resources and social authority across periods and regions.",
+        "prelims_lens": "Varna; jati; social stratification; land grants; labour.",
+        "mains_lens": "Analyse the sequence of social changes in ancient and early medieval India.",
+        "caution": "Avoid presenting social categories as static or universally applied."
+      }
+    },
+    {
+      "number": 33,
+      "title": "Legacy of Science and Civilization",
+      "start_page": 307,
+      "cluster": "Culture & Knowledge",
+      "study_question": "Knowledge systems, technology, medicine, mathematics, art and literature.",
+      "deep_dive": {
+        "core_question": "What is the legacy of ancient knowledge and material culture?",
+        "concepts": "Mathematics; astronomy; medicine; metallurgy; architecture; literature; art; knowledge transmission.",
+        "decode": "Study specific achievements with dates, contexts, texts, objects and transmission pathways.",
+        "prelims_lens": "Scientific traditions; craft technology; inscriptions; manuscripts; architecture.",
+        "mains_lens": "Evaluate contributions and limits of ancient Indian knowledge traditions.",
+        "caution": "Avoid unsupported priority claims or projecting modern disciplinary categories onto ancient practice."
+      }
+    }
+  ],
+  "periods": [
+    {
+      "id": "p1",
+      "date": "c. 2 million–10,000 BCE",
+      "label": "Palaeolithic and Mesolithic cultures",
+      "phase": "Prehistory",
+      "summary": "Hunter-gatherer lifeways, stone-tool traditions and adaptation to changing environments.",
+      "questions": [
+        "What do tool types and site locations reveal about subsistence?",
+        "How do environmental changes shape archaeological interpretation?"
+      ]
+    },
+    {
+      "id": "p2",
+      "date": "c. 7000 BCE onward (regional sequences)",
+      "label": "Neolithic communities",
+      "phase": "Prehistory",
+      "summary": "Food production, domestication and settled village life developed along regionally varied trajectories.",
+      "questions": [
+        "Where and how did food production emerge?",
+        "Why should Neolithic change not be treated as simultaneous everywhere?"
+      ]
+    },
+    {
+      "id": "p3",
+      "date": "c. 3000–1000 BCE (regional sequences)",
+      "label": "Chalcolithic cultures",
+      "phase": "Prehistory",
+      "summary": "Copper-stone assemblages and regional village cultures; not a uniform stage across the subcontinent.",
+      "questions": [
+        "How did regional ecologies shape settlement and material culture?",
+        "What does craft production indicate about social organisation?"
+      ]
+    },
+    {
+      "id": "p4",
+      "date": "c. 2600–1900 BCE",
+      "label": "Mature Harappan phase",
+      "phase": "Harappan",
+      "summary": "Urban settlements, standardisation, craft specialisation and long-distance exchange, preceded and followed by regional phases.",
+      "questions": [
+        "What evidence supports urban organisation?",
+        "What are the limits of inferring political authority from material remains?"
+      ]
+    },
+    {
+      "id": "p5",
+      "date": "c. 1500–1000 BCE (conventional broad range)",
+      "label": "Early Vedic phase",
+      "phase": "Vedic",
+      "summary": "Rigvedic textual traditions provide evidence for pastoral life, polity, society and ritual in a particular historical setting.",
+      "questions": [
+        "What can the Rigveda reveal, and what are its genre limitations?",
+        "How should textual chronology be handled?"
+      ]
+    },
+    {
+      "id": "p6",
+      "date": "c. 1000–600 BCE (conventional broad range)",
+      "label": "Later Vedic phase",
+      "phase": "Vedic",
+      "summary": "Agrarian expansion, iron use in parts of northern India, changing political forms and social stratification.",
+      "questions": [
+        "How did production and settlement change?",
+        "How did kin-based political forms evolve?"
+      ]
+    },
+    {
+      "id": "p7",
+      "date": "c. 6th century BCE onward",
+      "label": "Mahajanapadas and second urbanisation",
+      "phase": "Mahajanapadas",
+      "summary": "Territorial states, urban growth, monetisation and new religious movements in a changing social-economic setting.",
+      "questions": [
+        "Why did Magadha become powerful?",
+        "How were urbanisation, surplus and state formation connected?"
+      ]
+    },
+    {
+      "id": "p8",
+      "date": "c. 4th–2nd century BCE",
+      "label": "Mauryan empire",
+      "phase": "Empire",
+      "summary": "Large-scale imperial integration, administration, Ashoka's inscriptions and debates around dhamma and governance.",
+      "questions": [
+        "What do inscriptions reveal about imperial communication?",
+        "How should the Mauryan state be reconstructed from different source types?"
+      ]
+    },
+    {
+      "id": "p9",
+      "date": "c. 2nd century BCE–3rd century CE",
+      "label": "Post-Mauryan regional powers",
+      "phase": "Post-Mauryan",
+      "summary": "Indo-Greeks, Shakas, Kushanas, Satavahanas and others; trade networks, coinage and cultural interaction.",
+      "questions": [
+        "How did regional states participate in long-distance exchange?",
+        "What does coinage reveal — and not reveal — about an economy?"
+      ]
+    },
+    {
+      "id": "p10",
+      "date": "c. 4th–6th century CE",
+      "label": "Gupta period",
+      "phase": "Gupta",
+      "summary": "Imperial expansion, inscriptions, land grants and developments in literature, science and art.",
+      "questions": [
+        "How do inscriptions help reconstruct political power?",
+        "How should claims about a 'golden age' be evaluated?"
+      ]
+    },
+    {
+      "id": "p11",
+      "date": "c. 6th–12th century CE (regional variation)",
+      "label": "Early medieval transitions",
+      "phase": "Early Medieval",
+      "summary": "Land grants, regional polities, agrarian expansion, temple institutions and changing social-economic relations.",
+      "questions": [
+        "How did land grants alter relationships among rulers, intermediaries and cultivators?",
+        "Why are regional trajectories important?"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "ecology",
+      "name": "Ecology, climate & settlement",
+      "category": "Material worlds",
+      "question": "How did geography, rainfall, soils, rivers, forests and resource access shape where and how communities lived?",
+      "trajectory": "Palaeolithic adaptation → Neolithic settlement → Harappan urban geography → Ganga valley agrarian expansion → regional agrarian frontiers.",
+      "upsc": "Link environment to settlement patterns, food production, urbanisation and regional diversity.",
+      "caution": "Do not reduce historical change to geography alone; technology, institutions and human choices mediate environmental possibilities."
+    },
+    {
+      "id": "technology",
+      "name": "Technology & production",
+      "category": "Material worlds",
+      "question": "What did a new tool or technique make possible, and who controlled or benefited from it?",
+      "trajectory": "Stone tools → domestication and cultivation → copper/bronze craft → iron use → specialised crafts and production networks.",
+      "upsc": "Useful for Neolithic transition, Harappan crafts, iron and urbanisation, and economic change.",
+      "caution": "A technology's presence does not prove uniform adoption or an automatic social revolution."
+    },
+    {
+      "id": "urban",
+      "name": "Surplus, trade & urbanisation",
+      "category": "Material worlds",
+      "question": "How were surplus, specialised labour, exchange networks and towns connected?",
+      "trajectory": "Village production → Harappan urban networks → second urbanisation → post-Mauryan trade and coinage → changing early-medieval patterns.",
+      "upsc": "Build answers on urbanisation, crafts, merchants, trade routes, coins and regional economies.",
+      "caution": "Urban decline or fewer coins alone cannot establish a complete collapse of trade."
+    },
+    {
+      "id": "state",
+      "name": "State formation & administration",
+      "category": "Power & society",
+      "question": "How did authority expand from kin-based formations to territorial states and empires?",
+      "trajectory": "Later Vedic political change → Mahajanapadas → Magadha → Mauryan imperial structures → regional kingdoms.",
+      "upsc": "Connect taxation, army, officials, inscriptions, political legitimacy and territorial control.",
+      "caution": "Do not assume every polity had the same administrative structure or that normative texts describe actual practice."
+    },
+    {
+      "id": "social",
+      "name": "Social structure & inequality",
+      "category": "Power & society",
+      "question": "How did varna, jati, gender, labour and access to resources change across time?",
+      "trajectory": "Vedic social references → later Vedic stratification → Buddhist/Jain contexts → land grants and early-medieval hierarchies.",
+      "upsc": "Useful for social change, varna-jati, women, labour, land grants and the relationship between economy and hierarchy.",
+      "caution": "Avoid presenting varna as a fixed, universally enforced four-fold reality in every region and period."
+    },
+    {
+      "id": "religion",
+      "name": "Religion, philosophy & dissent",
+      "category": "Ideas & culture",
+      "question": "What social and intellectual settings shaped religious traditions and philosophical debates?",
+      "trajectory": "Vedic ritual traditions → Upanishadic speculation → Buddhism and Jainism → sectarian developments and devotional traditions.",
+      "upsc": "Explain context, ideas, institutions, patronage, spread and interaction — not just doctrine lists.",
+      "caution": "Do not explain the rise of Buddhism and Jainism through one cause or detach them from their social setting."
+    },
+    {
+      "id": "exchange",
+      "name": "Cultural exchange & connectivity",
+      "category": "Ideas & culture",
+      "question": "How did movement of people, goods and ideas reshape regional cultures?",
+      "trajectory": "Harappan exchange → north-western contacts → Indo-Greek/Shaka/Kushana contexts → Indian Ocean and Southeast Asian links.",
+      "upsc": "Link trade, art, religion, language, coinage and cross-cultural interaction.",
+      "caution": "Cultural influence is rarely one-way; distinguish contact, adaptation and local continuity."
+    },
+    {
+      "id": "sources",
+      "name": "Sources & historical method",
+      "category": "Evidence & method",
+      "question": "What can archaeology, inscriptions, coins, literature and foreign accounts tell us — and what are their limits?",
+      "trajectory": "Material remains and dating → seals and undeciphered script → Vedic and later texts → inscriptions and coins → foreign accounts.",
+      "upsc": "Essential for source-based questions, chronology, historiography and evaluating historical claims.",
+      "caution": "A source is not a transparent photograph of society; assess purpose, audience, genre, date, preservation and bias."
+    }
+  ],
+  "evidence": [
+    {
+      "type": "Archaeology",
+      "what": "Settlements, tools, pottery, burials, structures, botanical and faunal remains.",
+      "can": "Reveal material practices, settlement patterns, diet, craft, environment and change over time.",
+      "cannot": "Automatically identify a ruler, language, ethnicity, exact belief system or political constitution."
+    },
+    {
+      "type": "Inscriptions",
+      "what": "Texts engraved on rocks, pillars, copper plates, temple walls and other durable surfaces.",
+      "can": "Provide names, titles, orders, donations, administrative terms, political claims and language use.",
+      "cannot": "Be treated as neutral reports; inscriptions have authors, purposes, audiences and geographical limits."
+    },
+    {
+      "type": "Coins / numismatics",
+      "what": "Metal currency, symbols, legends, rulers, weight standards and find contexts.",
+      "can": "Help study authority, circulation, iconography, political claims and aspects of exchange.",
+      "cannot": "By themselves measure the entire volume of trade or prove monetisation across all regions."
+    },
+    {
+      "type": "Literary sources",
+      "what": "Vedic texts, epics, Puranas, Buddhist and Jain works, grammar, political and legal literature.",
+      "can": "Reveal ideas, social norms, debates, prescriptions, remembered traditions and linguistic evidence.",
+      "cannot": "Be read as straightforward descriptions of everyday life; date, genre and layers matter."
+    },
+    {
+      "type": "Foreign accounts",
+      "what": "Descriptions by visitors and writers from outside the subcontinent.",
+      "can": "Offer observations on places, institutions, trade, customs and political conditions.",
+      "cannot": "Be generalised without considering the author's purpose, access, translation and perspective."
+    },
+    {
+      "type": "Scientific methods",
+      "what": "Radiocarbon dating, pollen analysis, geology, archaeobotany, zooarchaeology and related methods.",
+      "can": "Help date contexts and reconstruct environmental, subsistence and biological evidence.",
+      "cannot": "Answer historical questions without archaeological context and careful interpretation."
+    }
+  ],
+  "sites": [
+    {
+      "name": "Harappa",
+      "region": "Punjab, Pakistan",
+      "river": "Ravi",
+      "importance": "Type-site of the civilisation; major settlement and cemetery evidence.",
+      "lat": 30.63,
+      "lon": 72.87
+    },
+    {
+      "name": "Mohenjo-daro",
+      "region": "Sindh, Pakistan",
+      "river": "Indus",
+      "importance": "Major urban centre; Great Bath and notable sculptures.",
+      "lat": 27.32,
+      "lon": 68.14
+    },
+    {
+      "name": "Dholavira",
+      "region": "Kutch, Gujarat, India",
+      "river": "Seasonal streams / island setting",
+      "importance": "Urban planning, reservoirs and water-management features.",
+      "lat": 23.89,
+      "lon": 70.22
+    },
+    {
+      "name": "Lothal",
+      "region": "Gujarat, India",
+      "river": "Bhogava",
+      "importance": "Craft production and maritime-exchange discussions.",
+      "lat": 22.52,
+      "lon": 72.25
+    },
+    {
+      "name": "Kalibangan",
+      "region": "Rajasthan, India",
+      "river": "Ghaggar",
+      "importance": "Settlement phases and evidence associated with ploughed fields.",
+      "lat": 29.47,
+      "lon": 74.13
+    },
+    {
+      "name": "Banawali",
+      "region": "Haryana, India",
+      "river": "Ghaggar system",
+      "importance": "Harappan settlement sequence and regional material culture.",
+      "lat": 29.56,
+      "lon": 75.02
+    },
+    {
+      "name": "Chanhudaro",
+      "region": "Sindh, Pakistan",
+      "river": "Indus region",
+      "importance": "Craft-production centre; no fortified citadel identified.",
+      "lat": 26.25,
+      "lon": 68.12
+    },
+    {
+      "name": "Mehrgarh",
+      "region": "Balochistan, Pakistan",
+      "river": "Bolan / Kachi plain context",
+      "importance": "Important early farming and herding sequence.",
+      "lat": 29.38,
+      "lon": 67.62
+    },
+    {
+      "name": "Sanchi",
+      "region": "Madhya Pradesh, India",
+      "river": "Betwa region",
+      "importance": "Buddhist monuments and patronage across periods.",
+      "lat": 23.48,
+      "lon": 77.74
+    },
+    {
+      "name": "Taxila",
+      "region": "Punjab, Pakistan",
+      "river": "Indus basin",
+      "importance": "Urban, educational and cross-cultural centre in the north-west.",
+      "lat": 33.75,
+      "lon": 72.82
+    },
+    {
+      "name": "Pataliputra",
+      "region": "Bihar, India",
+      "river": "Ganga–Son confluence zone",
+      "importance": "Major political centre associated with Magadha and Mauryas.",
+      "lat": 25.61,
+      "lon": 85.14
+    },
+    {
+      "name": "Ujjain",
+      "region": "Madhya Pradesh, India",
+      "river": "Shipra",
+      "importance": "Important political and commercial centre in central India.",
+      "lat": 23.18,
+      "lon": 75.78
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which approach best explains why ancient Indian regions developed different subsistence patterns?",
+      "opts": [
+        "A single pan-Indian cultural sequence",
+        "Ecology, resources, technology and human choices interacting regionally",
+        "Political dynasties alone"
+      ],
+      "a": 1,
+      "why": "Regional variation requires environmental and social explanation; geography is influential but not deterministic."
+    },
+    {
+      "q": "What is the central task of historiography?",
+      "opts": [
+        "Memorising rulers only",
+        "Examining how historians construct and interpret the past from evidence",
+        "Replacing archaeology with literary sources"
+      ],
+      "a": 1,
+      "why": "Historiography studies interpretations, methods, assumptions and changing evidence."
+    },
+    {
+      "q": "Which is the strongest way to use a literary source?",
+      "opts": [
+        "Treat it as a literal record of every event",
+        "Read genre, date, patronage, transmission and compare with other evidence",
+        "Assume it represents all social groups equally"
+      ],
+      "a": 1,
+      "why": "Source criticism asks what a text can and cannot establish."
+    },
+    {
+      "q": "How should geography be used in historical explanation?",
+      "opts": [
+        "As the only cause of historical change",
+        "As a set of enabling and constraining conditions interacting with human action",
+        "As irrelevant to settlement"
+      ],
+      "a": 1,
+      "why": "Geography matters without determining outcomes mechanically."
+    },
+    {
+      "q": "Which evidence can help reconstruct ancient environmental conditions?",
+      "opts": [
+        "Only royal genealogies",
+        "Pollen, sediments, plant remains and faunal evidence",
+        "Only coins"
+      ],
+      "a": 1,
+      "why": "Palaeoenvironmental and bioarchaeological evidence can illuminate past ecologies."
+    },
+    {
+      "q": "A linguistic loanword can most safely indicate:",
+      "opts": [
+        "A complete proof of racial identity",
+        "Possible contact or borrowing requiring corroboration",
+        "The exact date of a migration"
+      ],
+      "a": 1,
+      "why": "Linguistic evidence is useful but does not independently settle ethnicity or migration."
+    },
+    {
+      "q": "Which best characterises Palaeolithic subsistence?",
+      "opts": [
+        "Industrial agriculture",
+        "Foraging strategies including hunting and gathering",
+        "Widespread urban craft production"
+      ],
+      "a": 1,
+      "why": "Palaeolithic communities are studied through tools, fauna, landscapes and other evidence."
+    },
+    {
+      "q": "Which combination is most useful for identifying Neolithic lifeways?",
+      "opts": [
+        "Only royal inscriptions",
+        "Houses, storage, plant/animal remains and tool assemblages",
+        "Only imported coins"
+      ],
+      "a": 1,
+      "why": "Multiple archaeological indicators help reconstruct food production and settlement."
+    },
+    {
+      "q": "Why is “Chalcolithic” not one uniform civilisation?",
+      "opts": [
+        "All regions used identical tools",
+        "Regional cultures differed in pottery, settlement, economy and chronology",
+        "Copper was absent"
+      ],
+      "a": 1,
+      "why": "The label describes copper-stone tool use; regional assemblages varied."
+    },
+    {
+      "q": "Which statement about the Harappan script is safest?",
+      "opts": [
+        "It has been conclusively deciphered",
+        "It remains undeciphered, so many interpretations are debated",
+        "It proves a single known royal constitution"
+      ],
+      "a": 1,
+      "why": "The script is not securely deciphered; interpretations need caution."
+    },
+    {
+      "q": "Why should archaeological culture not automatically be equated with an ethnic group?",
+      "opts": [
+        "Material remains never matter",
+        "Similar artefacts can spread through exchange, imitation or shared practices",
+        "Ethnicity is always written on pottery"
+      ],
+      "a": 1,
+      "why": "Material culture alone does not prove language or ethnic identity."
+    },
+    {
+      "q": "Which is a major source for the early Vedic period?",
+      "opts": [
+        "Rig Veda Samhita",
+        "Allahabad pillar inscription",
+        "Arthashastra"
+      ],
+      "a": 0,
+      "why": "The Rig Veda is the earliest Vedic Samhita and a key textual source."
+    },
+    {
+      "q": "Which pair is associated with later Vedic territorial consolidation?",
+      "opts": [
+        "Kuru-Panchala",
+        "Chola-Pandya",
+        "Satavahana-Kushana"
+      ],
+      "a": 0,
+      "why": "Kuru and Panchala are central to the later Vedic upper doab setting."
+    },
+    {
+      "q": "Which statement best compares Jainism and Buddhism?",
+      "opts": [
+        "Both were shramana traditions but had distinct doctrines and institutions",
+        "They were identical branches of Vedic ritualism",
+        "Neither developed monastic communities"
+      ],
+      "a": 0,
+      "why": "Both arose in the shramana milieu but should not be conflated."
+    },
+    {
+      "q": "Which factor set best explains Magadha’s rise?",
+      "opts": [
+        "Geography and resources, agrarian expansion, routes and political leadership",
+        "One invention alone",
+        "Only foreign invasions"
+      ],
+      "a": 0,
+      "why": "A multi-causal explanation is historically stronger."
+    },
+    {
+      "q": "What is important when studying Alexander’s campaign in India?",
+      "opts": [
+        "Distinguishing campaign, control and longer-term cultural contact",
+        "Assuming permanent control over all India",
+        "Ignoring Greek accounts"
+      ],
+      "a": 0,
+      "why": "The scale and duration of control must be carefully qualified."
+    },
+    {
+      "q": "Which development is associated with the age of the Buddha?",
+      "opts": [
+        "Growth of towns, merchants and more complex states",
+        "End of all trade",
+        "A uniform empire across the subcontinent"
+      ],
+      "a": 0,
+      "why": "Urban and political changes accompanied social and religious developments."
+    },
+    {
+      "q": "Which source is especially important for Ashoka’s own public messages?",
+      "opts": [
+        "His inscriptions/edicts",
+        "Later court poetry alone",
+        "Sangam anthologies"
+      ],
+      "a": 0,
+      "why": "Edicts are primary evidence for royal communication and dhamma."
+    },
+    {
+      "q": "Which is the safest interpretation of Mauryan imperial integration?",
+      "opts": [
+        "Uniform central control in every locality",
+        "Large-scale integration with regional variation",
+        "A modern nation-state"
+      ],
+      "a": 1,
+      "why": "Mauryan reach was extensive but should not be assumed uniform."
+    },
+    {
+      "q": "What did Central Asian contacts contribute to?",
+      "opts": [
+        "Only military conflict",
+        "Trade, coinage, art and religious-cultural exchange",
+        "The end of all long-distance routes"
+      ],
+      "a": 1,
+      "why": "Contacts were multi-directional and shaped material and cultural life."
+    },
+    {
+      "q": "Which evidence is important for Satavahana history?",
+      "opts": [
+        "Inscriptions, coins, caves and donations",
+        "Only Vedic hymns",
+        "Only Greek epics"
+      ],
+      "a": 0,
+      "why": "Multiple epigraphic and material sources reconstruct Deccan political and social history."
+    },
+    {
+      "q": "Which is a major source for early historic Tamilakam?",
+      "opts": [
+        "Sangam literature alongside archaeology and Tamil-Brahmi inscriptions",
+        "Only Gupta prashastis",
+        "Only Chinese dynastic histories"
+      ],
+      "a": 0,
+      "why": "Literary, epigraphic and archaeological evidence must be read together."
+    },
+    {
+      "q": "Which best explains urban growth from c. 200 BCE to 250 CE?",
+      "opts": [
+        "Craft production, guilds, trade networks, coinage and political centres",
+        "A single foreign trade route",
+        "The disappearance of agriculture"
+      ],
+      "a": 0,
+      "why": "Urbanisation was linked to interacting production and exchange systems."
+    },
+    {
+      "q": "Which source is central to Samudragupta’s political career?",
+      "opts": [
+        "Prayaga Prashasti",
+        "Hathigumpha inscription",
+        "Junagadh rock inscription of Rudradaman"
+      ],
+      "a": 0,
+      "why": "The Prayaga Prashasti is a key eulogy for Samudragupta."
+    },
+    {
+      "q": "Why is the phrase “Golden Age” for the Gupta period debated?",
+      "opts": [
+        "It ignores the need to examine regional and social variation",
+        "No cultural developments occurred",
+        "All groups experienced identical prosperity"
+      ],
+      "a": 0,
+      "why": "Cultural achievements should be assessed alongside social and economic inequalities."
+    },
+    {
+      "q": "Which approach best studies eastern India’s historical development?",
+      "opts": [
+        "Treat it as a passive extension of the Ganga valley",
+        "Examine regional agrarian, political and religious processes",
+        "Exclude inscriptions"
+      ],
+      "a": 1,
+      "why": "Eastern India requires region-specific evidence and explanation."
+    },
+    {
+      "q": "Which sources illuminate Harsha’s reign?",
+      "opts": [
+        "Banabhatta, Xuanzang, inscriptions and coins",
+        "Only Rig Vedic hymns",
+        "Only Harappan seals"
+      ],
+      "a": 0,
+      "why": "Different source genres should be compared critically."
+    },
+    {
+      "q": "What could land grants change in early medieval rural society?",
+      "opts": [
+        "Rights, revenue claims, authority and agrarian relations",
+        "Only coin designs",
+        "Nothing beyond religious vocabulary"
+      ],
+      "a": 0,
+      "why": "Grants could reshape political and social relations, with regional variation."
+    },
+    {
+      "q": "Which concept is central to Upanishadic thought?",
+      "opts": [
+        "Atman and brahman",
+        "Ashvamedha as a coin",
+        "Guild monopolies"
+      ],
+      "a": 0,
+      "why": "Upanishadic traditions explore questions of self, ultimate reality and liberation."
+    },
+    {
+      "q": "How did Indian cultural traditions travel across Asia?",
+      "opts": [
+        "Through trade, pilgrimage, diplomacy and monastic networks",
+        "Only through conquest",
+        "Without local adaptation"
+      ],
+      "a": 0,
+      "why": "Transmission was selective, reciprocal and locally adapted."
+    },
+    {
+      "q": "How should the ancient-to-medieval transition be described?",
+      "opts": [
+        "As a single sudden event on one fixed date",
+        "As a gradual, regionally varied process of change and continuity",
+        "As complete cultural disappearance"
+      ],
+      "a": 1,
+      "why": "Political, agrarian and social changes unfolded unevenly."
+    },
+    {
+      "q": "Which is a sound method for studying caste and social change?",
+      "opts": [
+        "Assume categories remained unchanged",
+        "Compare textual norms with inscriptions and regional evidence",
+        "Use one text as universal description"
+      ],
+      "a": 1,
+      "why": "Social categories changed over time and region; norms do not always equal practice."
+    },
+    {
+      "q": "What is necessary when evaluating claims about ancient scientific achievements?",
+      "opts": [
+        "Check chronology, textual attribution and material evidence",
+        "Accept every later attribution as contemporary",
+        "Ignore transmission and context"
+      ],
+      "a": 0,
+      "why": "Historical claims need dating and source criticism."
+    }
+  ],
+  "pyqs": [
+    {
+      "year": 2025,
+      "topic": "Pallava ruler and royal titles",
+      "chapter_refs": [
+        27,
+        29
+      ],
+      "theme_refs": [
+        "state",
+        "exchange"
+      ],
+      "prompt": "Identify the Pallava ruler associated with the titles Mattavilasa, Vichitrachitta and Gunabhara.",
+      "answer": "Mahendravarman I",
+      "format": "Identification",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/harshavardhan-the-southern-dynasties/"
+    },
+    {
+      "year": 2025,
+      "topic": "Chinese pilgrim and Gupta ruler",
+      "chapter_refs": [
+        24,
+        25,
+        27
+      ],
+      "theme_refs": [
+        "sources",
+        "exchange"
+      ],
+      "prompt": "Match Fa-hien's visit to the Gupta ruler under whom he travelled in India.",
+      "answer": "Chandragupta II",
+      "format": "Identification",
+      "source": "MaargX UPSC Gupta-period PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/the-history-of-the-gupta-period/"
+    },
+    {
+      "year": 2025,
+      "topic": "Chola overseas expedition",
+      "chapter_refs": [
+        22,
+        30
+      ],
+      "theme_refs": [
+        "exchange",
+        "state"
+      ],
+      "prompt": "Identify the Chola ruler associated with the successful campaign against Srivijaya.",
+      "answer": "Rajendra I",
+      "format": "Identification",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/harshavardhan-the-southern-dynasties/"
+    },
+    {
+      "year": 2025,
+      "topic": "Mahajanapada-region and river pairs",
+      "chapter_refs": [
+        15,
+        17
+      ],
+      "theme_refs": [
+        "ecology",
+        "state"
+      ],
+      "prompt": "Evaluate the matching of Asmaka, Kamboja, Avanti and Kosala with rivers.",
+      "answer": "Only two pairs are correctly matched",
+      "format": "Statement / pair matching",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/history-of-the-vedic-period/"
+    },
+    {
+      "year": 2025,
+      "topic": "Ashokan administrative officers",
+      "chapter_refs": [
+        18,
+        19
+      ],
+      "theme_refs": [
+        "state",
+        "sources"
+      ],
+      "prompt": "Identify the administrative level associated with Pradeshika, Rajuka and Yukta in Ashokan inscriptions.",
+      "answer": "District-level administration",
+      "format": "Institution / inscription",
+      "source": "MaargX UPSC Mauryan PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/history-of-mauryan-age/"
+    },
+    {
+      "year": 2025,
+      "topic": "Harappan bronze sculpture",
+      "chapter_refs": [
+        10
+      ],
+      "theme_refs": [
+        "technology",
+        "sources"
+      ],
+      "prompt": "Identify the material of the Dancing Girl figurine found at Mohenjo-daro.",
+      "answer": "Bronze",
+      "format": "Archaeological object",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/"
+    },
+    {
+      "year": 2024,
+      "topic": "Archaeological sites and descriptions",
+      "chapter_refs": [
+        3,
+        9,
+        10,
+        22
+      ],
+      "theme_refs": [
+        "sources",
+        "urban"
+      ],
+      "prompt": "Evaluate the site-state-description pairs involving Chandraketugarh, Inamgaon, Mangadu and Salihundam.",
+      "answer": "Pairs 2 and 3 only",
+      "format": "Statement / pair matching",
+      "source": "MaargX UPSC 2024 PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/year/2024/"
+    },
+    {
+      "year": 2024,
+      "topic": "Upanishads and Puranas",
+      "chapter_refs": [
+        11,
+        12,
+        29
+      ],
+      "theme_refs": [
+        "religion",
+        "sources"
+      ],
+      "prompt": "Assess statements about parables in the Upanishads and the relative chronology of Upanishads and Puranas.",
+      "answer": "Statement 2 only",
+      "format": "Statement evaluation",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/"
+    },
+    {
+      "year": 2023,
+      "topic": "Dhanyakataka and Buddhist geography",
+      "chapter_refs": [
+        14,
+        21
+      ],
+      "theme_refs": [
+        "religion",
+        "ecology"
+      ],
+      "prompt": "Locate Dhanyakataka, an important Buddhist centre associated with the Mahasanghikas.",
+      "answer": "Andhra",
+      "format": "Place identification",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/"
+    },
+    {
+      "year": 2023,
+      "topic": "Ancient South Indian ports",
+      "chapter_refs": [
+        22,
+        23
+      ],
+      "theme_refs": [
+        "urban",
+        "exchange"
+      ],
+      "prompt": "Identify the shared function of Korkai, Poompuhar and Muchiri.",
+      "answer": "Ports",
+      "format": "Place / function",
+      "source": "MaargX UPSC Ancient History PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/"
+    },
+    {
+      "year": 2021,
+      "topic": "Post-Gupta regional powers",
+      "chapter_refs": [
+        24,
+        26,
+        27,
+        31
+      ],
+      "theme_refs": [
+        "state"
+      ],
+      "prompt": "Identify the kingdoms holding power in northern India between Gupta decline and Harsha's rise.",
+      "answer": "Guptas of Magadha, Pushyabhutis, Maukharis and Maitrakas",
+      "format": "Multiple statement selection",
+      "source": "MaargX UPSC Gupta-period PYQ index; cross-check against official paper.",
+      "url": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/the-history-of-the-gupta-period/"
+    }
+  ],
+  "pyq_meta": {
+    "coverage": "Curated, cross-referenced starter set; not a complete transcription of every Ancient History PYQ.",
+    "count": 11,
+    "classification_note": "Questions are paraphrased for indexing. Answer keys are secondary-source cross-checks and should be verified against the official UPSC paper and final key where applicable.",
+    "official_archive": "https://www.upsc.gov.in/exam-documents/question-papers/",
+    "secondary_index": "https://maargxupsc.com/previous-year-upsc-questions/ancient-history/"
+  },
+  "map_note": "Schematic plotted locations using approximate coordinates for study orientation. Not a survey map, administrative boundary map or substitute for an authoritative atlas.",
+  "chapter_notes": [
+    {
+      "chapter": 1,
+      "title": "The Significance of Ancient Indian History",
+      "page": 1,
+      "cluster": "Foundations",
+      "central_idea": "Why ancient history matters",
+      "key_points": [
+        "It explains the long-term formation of social institutions, production systems, political authority, cultural practices and regional identities.",
+        "Read change through material conditions as well as texts, beliefs and political narratives.",
+        "Ancient history is not a straight march from “primitive” to “advanced”; different regions followed different trajectories."
+      ],
+      "revision_anchors": [
+        "Prehistory → food production → urbanism → states/empires → regional formations",
+        "Continuity and change; regional variation; historical method"
+      ],
+      "upsc_application": [
+        "Why study ancient India? Link historical processes to society, economy, polity, culture and heritage."
+      ],
+      "caution": "Avoid treating present-day identities or boundaries as unchanged since antiquity.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the significance of ancient indian history."
+    },
+    {
+      "chapter": 2,
+      "title": "Modern Historians of Ancient India",
+      "page": 6,
+      "cluster": "Foundations",
+      "central_idea": "How historians reconstruct the past",
+      "key_points": [
+        "Colonial, nationalist, Marxist, subaltern, feminist and other approaches ask different questions of the same evidence.",
+        "Historiography changes when new archaeological evidence, methods and interpretations emerge.",
+        "A historian distinguishes evidence, inference, hypothesis and speculation."
+      ],
+      "revision_anchors": [
+        "Colonial knowledge and periodisation",
+        "Nationalist responses and civilisational narratives",
+        "Materialist/social-history approaches; newer regional and gender perspectives"
+      ],
+      "upsc_application": [
+        "Compare interpretations; identify assumptions behind a historical explanation."
+      ],
+      "caution": "Do not reduce a historian’s entire work to a single label; read argument and evidence.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with modern historians of ancient india."
+    },
+    {
+      "chapter": 3,
+      "title": "Nature of Sources and Historical Construction",
+      "page": 14,
+      "cluster": "Foundations",
+      "central_idea": "Sources and historical construction",
+      "key_points": [
+        "Literary sources: Vedic, Buddhist, Jain, epic, Puranic, Sangam and secular accounts.",
+        "Archaeology: settlements, ceramics, tools, burials, architecture, inscriptions and environmental data.",
+        "Epigraphy and numismatics provide dated, contextual evidence but also have limits.",
+        "Texts are composed in particular settings; genre, patronage, transmission and later redaction matter."
+      ],
+      "revision_anchors": [
+        "Source type → context → what it can establish → what it cannot establish",
+        "Corroboration across independent evidence; dating methods; regional gaps"
+      ],
+      "upsc_application": [
+        "Source criticism is a recurring Mains theme; connect text and archaeology."
+      ],
+      "caution": "A text is not a transparent record; absence of evidence is not automatically evidence of absence.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with nature of sources and historical construction."
+    },
+    {
+      "chapter": 4,
+      "title": "Geographical Setting",
+      "page": 31,
+      "cluster": "Foundations",
+      "central_idea": "Geography as a historical variable",
+      "key_points": [
+        "Mountains, passes, river systems, plains, plateaus, coasts and monsoon patterns shaped movement and settlement possibilities.",
+        "Geography enables and constrains; it does not mechanically determine historical outcomes.",
+        "River valleys, resource zones and coastal corridors connected communities."
+      ],
+      "revision_anchors": [
+        "Himalayan and north-western routes",
+        "Indus and Ganga plains; Deccan plateau; eastern and western coasts",
+        "Regional ecological diversity"
+      ],
+      "upsc_application": [
+        "Map regions, rivers, passes and cultural zones alongside chronology."
+      ],
+      "caution": "Avoid environmental determinism; technology, institutions and human choices also matter.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with geographical setting."
+    },
+    {
+      "chapter": 5,
+      "title": "Ecology and Environment",
+      "page": 40,
+      "cluster": "Foundations",
+      "central_idea": "Ecology, environment and settlement",
+      "key_points": [
+        "Climate, rainfall, soils, vegetation, water availability and fauna affected subsistence choices.",
+        "Environmental change and human adaptation are mutually connected.",
+        "Archaeobotany, zooarchaeology and palaeoenvironmental evidence help reconstruct past landscapes."
+      ],
+      "revision_anchors": [
+        "Pastoralism, farming and mixed economies",
+        "River shifts, aridity, forests and resource access",
+        "Human impact and ecological adaptation"
+      ],
+      "upsc_application": [
+        "Explain why similar technologies produce different outcomes in different ecologies."
+      ],
+      "caution": "Do not assume modern climate or river courses were identical in antiquity.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with ecology and environment."
+    },
+    {
+      "chapter": 6,
+      "title": "The Linguistic Background",
+      "page": 45,
+      "cluster": "Foundations",
+      "central_idea": "Language and cultural interaction",
+      "key_points": [
+        "Language families and linguistic layers help study migration, contact and cultural interaction.",
+        "Loanwords and place names can suggest contact but rarely prove a complete migration narrative alone.",
+        "Language, ethnicity, material culture and political identity are not interchangeable categories."
+      ],
+      "revision_anchors": [
+        "Indo-Aryan, Dravidian, Austroasiatic and other linguistic traditions",
+        "Borrowing, substrate influence and multilingual settings"
+      ],
+      "upsc_application": [
+        "Use linguistic evidence as one strand alongside archaeology and texts."
+      ],
+      "caution": "Avoid equating language with race or treating linguistic boundaries as fixed.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the linguistic background."
+    },
+    {
+      "chapter": 7,
+      "title": "Human Evolution: The Old Stone Age",
+      "page": 50,
+      "cluster": "Early Communities",
+      "central_idea": "Old Stone Age: human evolution and adaptation",
+      "key_points": [
+        "Palaeolithic communities depended largely on hunting, gathering and other foraging strategies.",
+        "Stone-tool industries and their contexts help identify technological traditions.",
+        "Palaeolithic phases are studied through tool typology, stratigraphy, fauna and environmental evidence."
+      ],
+      "revision_anchors": [
+        "Lower, Middle and Upper Palaeolithic frameworks",
+        "Hominin evolution; mobility; shelters and landscapes",
+        "Core, flake and blade technologies"
+      ],
+      "upsc_application": [
+        "Identify tool types, broad phases and major site-region associations from the text."
+      ],
+      "caution": "Do not infer a uniform lifestyle from one tool assemblage.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with human evolution: the old stone age."
+    },
+    {
+      "chapter": 8,
+      "title": "The Neolithic Age: First Food Producers and Animal Keepers",
+      "page": 58,
+      "cluster": "Early Communities",
+      "central_idea": "Neolithic: food production and settled life",
+      "key_points": [
+        "Domestication and cultivation developed at different times and places; there was no single universal Neolithic transition.",
+        "Grinding stones, polished tools, houses, storage, plant remains and animal bones are key evidence.",
+        "Food production could support more permanent settlements and new social relations."
+      ],
+      "revision_anchors": [
+        "Mehrgarh and north-western evidence",
+        "Kashmir, Ganga valley, eastern and southern Neolithic traditions",
+        "Crop/animal domestication and regional variation"
+      ],
+      "upsc_application": [
+        "Compare regional Neolithic patterns; link evidence to subsistence."
+      ],
+      "caution": "Do not assume all communities became farmers or settled at the same time.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the neolithic age: first food producers and animal keepers."
+    },
+    {
+      "chapter": 9,
+      "title": "Chalcolithic Cultures",
+      "page": 63,
+      "cluster": "Early Communities",
+      "central_idea": "Chalcolithic cultures: regional farming communities",
+      "key_points": [
+        "Copper and stone tools coexisted; technologies and settlement forms varied by region.",
+        "Pottery styles, house plans, crops, animal remains and burial practices define cultural assemblages.",
+        "Some communities show craft specialisation and exchange without urban state structures."
+      ],
+      "revision_anchors": [
+        "Ahar-Banas, Malwa, Jorwe and other regional cultures",
+        "Settlement hierarchy, agriculture, crafts and interaction with Harappans"
+      ],
+      "upsc_application": [
+        "Site-culture-region matching; compare Chalcolithic and Harappan systems."
+      ],
+      "caution": "“Chalcolithic” is a technological label, not a single uniform civilisation.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with chalcolithic cultures."
+    },
+    {
+      "chapter": 10,
+      "title": "Harappan Culture: Bronze Age Urbanisation in the Indus Valley",
+      "page": 74,
+      "cluster": "Harappan & Vedic",
+      "central_idea": "Harappan culture: Bronze Age urbanisation",
+      "key_points": [
+        "Urban centres show planned streets, drainage, standardised weights, craft production and long-distance exchange.",
+        "Settlement hierarchy included major cities, towns, smaller settlements and specialised sites.",
+        "Seals, script, ceramics, architecture, burials and trade objects are evidence; script remains undeciphered.",
+        "Political organisation and religious meanings remain debated."
+      ],
+      "revision_anchors": [
+        "Early, Mature and Late Harappan phases; regional diversity",
+        "Harappa, Mohenjo-daro, Dholavira, Lothal, Kalibangan, Rakhigarhi and other sites",
+        "Crafts, agriculture, trade, water management and decline/transformation"
+      ],
+      "upsc_application": [
+        "Site-feature mapping; urban planning; economy; external contacts; decline debates."
+      ],
+      "caution": "Do not claim a deciphered script, a confirmed ruler system or one single cause of decline.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with harappan culture: bronze age urbanisation in the indus valley."
+    },
+    {
+      "chapter": 11,
+      "title": "Identity of Aryan Culture",
+      "page": 94,
+      "cluster": "Harappan & Vedic",
+      "central_idea": "The identity of Aryan culture: evidence and debate",
+      "key_points": [
+        "The question involves language, texts, archaeology, migration and cultural interaction.",
+        "Rigvedic evidence must be read in its textual and geographical context.",
+        "Material cultures cannot be equated mechanically with linguistic or ethnic identities."
+      ],
+      "revision_anchors": [
+        "Indo-Iranian linguistic connections",
+        "Archaeological evidence and limits of cultural identification",
+        "Migration, interaction and continuity debates"
+      ],
+      "upsc_application": [
+        "Frame answers around evidence and competing interpretations rather than slogans."
+      ],
+      "caution": "Avoid racial essentialism and false certainty; distinguish language from biological ancestry.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with identity of aryan culture."
+    },
+    {
+      "chapter": 12,
+      "title": "The Age of the Rig Veda",
+      "page": 106,
+      "cluster": "Harappan & Vedic",
+      "central_idea": "The Rig Veda and early Vedic society",
+      "key_points": [
+        "The Rig Veda is the earliest Vedic Samhita and a major source for early Vedic society.",
+        "Pastoralism and cattle wealth were important; agriculture and crafts were also known.",
+        "Kin-based political units and assemblies shaped authority; social divisions were less formalised than in later texts.",
+        "Religion centred on hymns and offerings to deities such as Indra, Agni and Soma."
+      ],
+      "revision_anchors": [
+        "Jana, vis, rajan, sabha, samiti and vidatha",
+        "Cattle, pastoral economy, gifts and conflict",
+        "Rigvedic geography and textual chronology"
+      ],
+      "upsc_application": [
+        "Compare Early and Later Vedic society across economy, polity, society and religion."
+      ],
+      "caution": "Do not portray early Vedic society as exclusively pastoral or socially egalitarian in an absolute sense.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the age of the rig veda."
+    },
+    {
+      "chapter": 13,
+      "title": "The Later Vedic Phase: Transition to State and Social Orders",
+      "page": 117,
+      "cluster": "Harappan & Vedic",
+      "central_idea": "Agrarian expansion, territoriality and social stratification",
+      "key_points": [
+        "Later Vedic texts (Samhitas and Brahmanas) and Painted Grey Ware archaeology are central evidence for c. 1000–500 BCE in the upper Gangetic basin.",
+        "Expansion moved from Punjab into the western Ganga-Yamuna doab; Kuru-Panchala became important, followed by movement east towards Kosala and Videha.",
+        "Iron use spread unevenly; iron weapons are reported in western UP from c. 800 BCE, while earliest eastern UP/Videha implements are placed around the 7th century BCE in Sharma’s account.",
+        "Agriculture became the chief subsistence base; rice and wheat gained importance alongside barley.",
+        "Craft specialisation and settled PGW sites increased, but towns remained only incipient/proto-urban.",
+        "Tribal assemblies weakened as territorial kingship, tribute and royal rituals gained importance.",
+        "Four-varna hierarchy became more explicit; Brahmanas and Kshatriyas gained privileges, Vaishyas produced/paid tribute, and Shudras faced exclusions.",
+        "Ritual elaboration and Upanishadic speculation coexisted; the Upanishads explored atman and brahman."
+      ],
+      "revision_anchors": [
+        "Texts + PGW archaeology; jana → janapada; bali → tribute; rajan → territorial ruler",
+        "Kuru-Panchala/Hastinapur → Kosala/Videha; iron + agrarian change + political authority",
+        "Rajasūya, Ashvamedha, Vajapeya; Sabha/Samiti; varna and upanayana"
+      ],
+      "upsc_application": [
+        "Explain the transition as a connected process: agrarian base, settlement, surplus, power, hierarchy and ideas."
+      ],
+      "caution": "Iron alone did not create the state; PGW is an archaeological culture, not proof of a single ethnic identity. Dates and epic-war traditions require qualification.",
+      "source_note": "Chapter 13 content cross-checked against OCR of the uploaded Sharma PDF, pp. 117–129.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the later vedic phase: transition to state and social orders."
+    },
+    {
+      "chapter": 14,
+      "title": "Jainism and Buddhism",
+      "page": 130,
+      "cluster": "Religions & Ideas",
+      "central_idea": "Jainism and Buddhism: new paths and social setting",
+      "key_points": [
+        "Both traditions arose in the wider shramana milieu of the middle Ganga region.",
+        "They questioned aspects of Vedic ritual authority and offered alternative paths to liberation.",
+        "Monastic institutions, patronage, ethical teachings and communication networks supported their spread."
+      ],
+      "revision_anchors": [
+        "Mahavira and the Tirthankaras; Jain doctrines and sects",
+        "Gautama Buddha; Four Noble Truths and Eightfold Path",
+        "Sangha, councils, patronage, stupas and spread"
+      ],
+      "upsc_application": [
+        "Compare Jainism and Buddhism: doctrine, ethics, institutions, patronage and geography."
+      ],
+      "caution": "Avoid collapsing the two traditions into one; distinguish early teachings from later developments.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with jainism and buddhism."
+    },
+    {
+      "chapter": 15,
+      "title": "Territorial States and the Rise of Magadha",
+      "page": 145,
+      "cluster": "States & Empires",
+      "central_idea": "Mahajanapadas and the rise of Magadha",
+      "key_points": [
+        "The 6th century BCE saw larger territorial states and oligarchic gana-sanghas.",
+        "Agricultural expansion, routes, resources, political leadership and warfare shaped interstate competition.",
+        "Magadha’s rise needs a multi-factor explanation involving geography, resources and state capacity."
+      ],
+      "revision_anchors": [
+        "Sixteen Mahajanapadas; capitals and regions",
+        "Rajagriha and Pataliputra; Haryanka, Shishunaga and Nanda traditions",
+        "Gana-sanghas and monarchies"
+      ],
+      "upsc_application": [
+        "Map Mahajanapadas and explain Magadha’s advantages without monocausal claims."
+      ],
+      "caution": "Lists and boundaries vary across sources; do not confuse later imperial geography with early Magadha.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with territorial states and the rise of magadha."
+    },
+    {
+      "chapter": 16,
+      "title": "Iranian and Macedonian Invasions",
+      "page": 153,
+      "cluster": "States & Empires",
+      "central_idea": "Iranian and Macedonian contacts",
+      "key_points": [
+        "North-western regions experienced Achaemenid expansion and later Macedonian campaigns.",
+        "Contacts affected political geography, routes, coinage, administration and cross-cultural exchange.",
+        "Greek accounts are valuable but need comparison with Indian evidence."
+      ],
+      "revision_anchors": [
+        "Achaemenid control in north-western India",
+        "Alexander’s campaign and the political landscape",
+        "Indo-Greek contact and historiographical limits"
+      ],
+      "upsc_application": [
+        "Locate regions and distinguish invasion, control, contact and cultural impact."
+      ],
+      "caution": "Avoid exaggerating the duration or geographic extent of foreign control.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with iranian and macedonian invasions."
+    },
+    {
+      "chapter": 17,
+      "title": "State Structure and the Varna System in the Age of the Buddha",
+      "page": 158,
+      "cluster": "States & Empires",
+      "central_idea": "State structure and varna in the age of the Buddha",
+      "key_points": [
+        "The period saw diverse monarchies and gana-sanghas, expanding taxation and administrative roles.",
+        "Agrarian production, towns, merchants and coinage supported more complex political economies.",
+        "Social categories and status were contested in Brahmanical and shramana sources."
+      ],
+      "revision_anchors": [
+        "Gahapati, setthi, shreni, gahapati and household economy",
+        "Taxes, officials, army and fortified capitals",
+        "Varna, jati, gender and social mobility"
+      ],
+      "upsc_application": [
+        "Connect state formation with agrarian surplus, urban life and social change."
+      ],
+      "caution": "Texts are normative or polemical as well as descriptive; avoid assuming practice matched prescription.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with state structure and the varna system in the age of the buddha."
+    },
+    {
+      "chapter": 18,
+      "title": "The Maurya Age",
+      "page": 170,
+      "cluster": "States & Empires",
+      "central_idea": "The Maurya age: empire and governance",
+      "key_points": [
+        "The Mauryan Empire created an unusually extensive political formation in the subcontinent.",
+        "Ashokan inscriptions are primary evidence for royal communication, dhamma and administration.",
+        "Arthashastra, Greek accounts, archaeology and later traditions must be used critically."
+      ],
+      "revision_anchors": [
+        "Chandragupta, Bindusara, Ashoka and successors",
+        "Provincial centres, officials, revenue and military power",
+        "Ashokan edicts, dhamma, Kalinga and policy"
+      ],
+      "upsc_application": [
+        "Edict locations and types; administration; sources; Ashoka’s dhamma."
+      ],
+      "caution": "Do not treat Arthashastra as a direct administrative manual for every Mauryan practice.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the maurya age."
+    },
+    {
+      "chapter": 19,
+      "title": "The Significance of the Maurya Rule",
+      "page": 179,
+      "cluster": "States & Empires",
+      "central_idea": "The significance and limits of Mauryan rule",
+      "key_points": [
+        "Mauryan rule connected regions through political authority, roads, communication, trade and imperial ideology.",
+        "Ashokan inscriptions made royal messages visible across a large area and in multiple languages/scripts.",
+        "Imperial integration varied by region; centralisation should not be assumed uniform."
+      ],
+      "revision_anchors": [
+        "Imperial integration and regional variation",
+        "Dhamma as ethical-political communication",
+        "Post-Mauryan transition and debates on decline"
+      ],
+      "upsc_application": [
+        "Assess the Mauryan Empire as both an integrative state and a regionally uneven formation."
+      ],
+      "caution": "Avoid describing the empire as a modern nation-state or assuming uniform bureaucratic reach.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the significance of the maurya rule."
+    },
+    {
+      "chapter": 20,
+      "title": "Central Asian Contact and Cultural Impact",
+      "page": 190,
+      "cluster": "Regional Worlds",
+      "central_idea": "Central Asian contacts and cultural impact",
+      "key_points": [
+        "Indo-Greeks, Shakas, Parthians and Kushanas connected the subcontinent with Central Asia and wider Eurasian networks.",
+        "Political contact stimulated coinage, trade, art, religious patronage and cultural interaction.",
+        "Kanishka’s reign and Buddhist developments are important but chronology and details are debated."
+      ],
+      "revision_anchors": [
+        "North-western routes and Silk Road connections",
+        "Gandhara and Mathura art; coinage and inscriptions",
+        "Buddhism and transregional exchange"
+      ],
+      "upsc_application": [
+        "Dynasty-region-ruler-culture matching; art schools and trade networks."
+      ],
+      "caution": "Do not assume cultural influence moved in only one direction.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with central asian contact and cultural impact."
+    },
+    {
+      "chapter": 21,
+      "title": "The Satavahana Phase",
+      "page": 203,
+      "cluster": "Regional Worlds",
+      "central_idea": "The Satavahana phase",
+      "key_points": [
+        "The Satavahanas were an important Deccan power with changing political reach and regional relationships.",
+        "Inscriptions, coins, caves and land/religious donations illuminate polity and society.",
+        "Trade routes, ports, craft groups and Buddhist establishments were significant."
+      ],
+      "revision_anchors": [
+        "Gautamiputra Satakarni and other rulers",
+        "Prakrit inscriptions, matronymics and political claims",
+        "Deccan routes, guilds, donations and cave sites"
+      ],
+      "upsc_application": [
+        "Map Deccan geography; understand inscriptions, coins and patronage."
+      ],
+      "caution": "Dynastic chronology and territorial extent are reconstructed from uneven evidence.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the satavahana phase."
+    },
+    {
+      "chapter": 22,
+      "title": "The Dawn of History in the Deep South",
+      "page": 211,
+      "cluster": "Regional Worlds",
+      "central_idea": "The dawn of history in the Deep South",
+      "key_points": [
+        "Early historic south India is reconstructed through Tamil-Brahmi inscriptions, Sangam literature, archaeology, coins and megalithic contexts.",
+        "Chiefdoms, agrarian zones, pastoral groups, crafts and maritime exchange coexisted.",
+        "The Chera, Chola and Pandya polities are known through literary and material evidence."
+      ],
+      "revision_anchors": [
+        "Megalithic burials and iron",
+        "Sangam landscape concepts (tinai), poetry and patronage",
+        "Ports, Roman trade and inland production"
+      ],
+      "upsc_application": [
+        "Korkai, Puhar/Poompuhar, Muziris/Muchiri and regional geography."
+      ],
+      "caution": "Sangam texts are layered literary sources, not straightforward administrative records.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with the dawn of history in the deep south."
+    },
+    {
+      "chapter": 23,
+      "title": "Crafts, Commerce, and Urban Growth (200 BC–AD 250)",
+      "page": 221,
+      "cluster": "Regional Worlds",
+      "central_idea": "Crafts, commerce and urban growth (c. 200 BCE–250 CE)",
+      "key_points": [
+        "Craft specialisation, guilds, merchant activity, coinage and routes supported expanding exchange.",
+        "Inland and maritime trade linked the subcontinent with the Indian Ocean and Central Asia.",
+        "Urban centres varied in function and scale; economic growth was regionally uneven."
+      ],
+      "revision_anchors": [
+        "Shrenis, merchants, artisans and donations",
+        "Punch-marked and later coinage; trade routes and ports",
+        "Roman trade, amphorae, beads, textiles and urban sites"
+      ],
+      "upsc_application": [
+        "Explain the relationship among production, monetisation, trade and urbanisation."
+      ],
+      "caution": "Do not infer that all regions experienced uniform urban growth or that Roman trade alone drove it.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with crafts, commerce, and urban growth (200 bc–ad 250)."
+    },
+    {
+      "chapter": 24,
+      "title": "Rise and Growth of the Gupta Empire",
+      "page": 231,
+      "cluster": "Regional Worlds",
+      "central_idea": "Rise and growth of the Gupta Empire",
+      "key_points": [
+        "The Gupta polity expanded in north India through conquest, alliances and changing regional relationships.",
+        "Inscriptions, coins, literature and foreign accounts are key sources.",
+        "The nature of Gupta authority and the degree of centralisation remain debated."
+      ],
+      "revision_anchors": [
+        "Chandragupta I, Samudragupta, Chandragupta II and successors",
+        "Prayaga Prashasti; coins; matrimonial and political alliances",
+        "Frontiers, feudatories and regional powers"
+      ],
+      "upsc_application": [
+        "Samudragupta’s campaigns; inscriptions; political integration."
+      ],
+      "caution": "Avoid equating political-cultural florescence with uniform prosperity for all groups.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with rise and growth of the gupta empire."
+    },
+    {
+      "chapter": 25,
+      "title": "Life in the Gupta Age",
+      "page": 237,
+      "cluster": "Regional Worlds",
+      "central_idea": "Life in the Gupta age",
+      "key_points": [
+        "Literature, art, architecture, religion, science and economic life developed in diverse ways.",
+        "Land grants, social hierarchy, gender relations and rural structures need equal attention alongside elite culture.",
+        "Archaeological and inscriptional evidence reveals regional variation."
+      ],
+      "revision_anchors": [
+        "Sanskrit culture and courtly literature",
+        "Temple forms, sculpture, coins and education",
+        "Land grants, agrarian relations, caste and gender"
+      ],
+      "upsc_application": [
+        "Balance achievements in culture/science with social and economic analysis."
+      ],
+      "caution": "“Golden age” is a debated label; specify whose prosperity and which regions.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with life in the gupta age."
+    },
+    {
+      "chapter": 26,
+      "title": "Spread of Civilization in Eastern India",
+      "page": 250,
+      "cluster": "Regional Worlds",
+      "central_idea": "Spread of civilisation in eastern India",
+      "key_points": [
+        "Eastern India saw agrarian expansion, state formation, religious institutions and cultural interaction.",
+        "Bengal and adjoining regions are illuminated by inscriptions, settlements, land grants and religious remains.",
+        "Regional processes cannot be treated as a mere extension of north Indian developments."
+      ],
+      "revision_anchors": [
+        "Magadha, Bengal and adjoining eastern regions",
+        "Brahmanical and Buddhist institutions",
+        "Agrarian expansion, settlement and local political formations"
+      ],
+      "upsc_application": [
+        "Trace the region-specific processes and evidence."
+      ],
+      "caution": "Avoid assuming uniform cultural assimilation or a single direction of diffusion.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with spread of civilization in eastern india."
+    },
+    {
+      "chapter": 27,
+      "title": "Harsha and His Times",
+      "page": 255,
+      "cluster": "Regional Worlds",
+      "central_idea": "Harsha and his times",
+      "key_points": [
+        "Harsha’s power was centred in north India but its reach and political structure varied.",
+        "Banabhatta, Xuanzang, inscriptions and coins offer different perspectives.",
+        "Religious patronage, diplomacy and regional politics shaped the period."
+      ],
+      "revision_anchors": [
+        "Pushyabhuti/Vardhana lineage; Kanauj and political contest",
+        "Xuanzang’s account; assemblies and patronage",
+        "Relations with Deccan powers and regional rulers"
+      ],
+      "upsc_application": [
+        "Compare literary, foreign and epigraphic sources; map political geography."
+      ],
+      "caution": "Do not read court biography or travelogue as neutral, comprehensive reportage.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with harsha and his times."
+    },
+    {
+      "chapter": 28,
+      "title": "Brahmanization, Rural Expansion, and Peasant Protest in the Peninsula",
+      "page": 265,
+      "cluster": "Early Medieval Transitions",
+      "central_idea": "Brahmanisation, rural expansion and peasant protest in the peninsula",
+      "key_points": [
+        "Land grants and agrarian expansion reshaped rural society and political authority in parts of the peninsula.",
+        "Brahmanical institutions, local chiefs, cultivators and existing social groups interacted in varied ways.",
+        "Inscriptions reveal grants, rights, exemptions and changing rural relations."
+      ],
+      "revision_anchors": [
+        "Brahmadeya and agrahara grants",
+        "Expansion of cultivation and settlement",
+        "Peasant resistance, local protest and regional variation"
+      ],
+      "upsc_application": [
+        "Explain how land grants could change revenue, authority and social relations."
+      ],
+      "caution": "Avoid assuming land grants instantly created a uniform feudal system everywhere.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with brahmanization, rural expansion, and peasant protest in the peninsula."
+    },
+    {
+      "chapter": 29,
+      "title": "Developments in Philosophy",
+      "page": 276,
+      "cluster": "Religions & Ideas",
+      "central_idea": "Developments in philosophy",
+      "key_points": [
+        "Indian philosophical traditions developed through debate on knowledge, reality, self, liberation and valid reasoning.",
+        "Brahmanical systems and Buddhist/Jain philosophical traditions interacted and contested one another.",
+        "Texts developed over time; do not project later systematisation onto early periods."
+      ],
+      "revision_anchors": [
+        "Upanishadic thought: atman, brahman, karma, moksha",
+        "Six orthodox systems; Buddhist and Jain schools",
+        "Debate, logic, epistemology and metaphysics"
+      ],
+      "upsc_application": [
+        "Compare schools by core problem, concepts and method."
+      ],
+      "caution": "Chronology and textual layers matter; avoid presenting all doctrines as contemporaneous.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with developments in philosophy."
+    },
+    {
+      "chapter": 30,
+      "title": "Cultural Interaction with Asian Countries",
+      "page": 281,
+      "cluster": "Regional Worlds",
+      "central_idea": "Cultural interaction with Asian countries",
+      "key_points": [
+        "Trade, pilgrimage, diplomacy, migration and monastic networks connected India with Central, East and Southeast Asia.",
+        "Buddhism, scripts, art forms, political ideas and commercial practices travelled and were adapted locally.",
+        "Cultural transmission was reciprocal and selective."
+      ],
+      "revision_anchors": [
+        "Sri Lanka, Central Asia, China and Southeast Asia",
+        "Monks, merchants, texts, missions and maritime routes",
+        "Adaptation of Indian ideas in local contexts"
+      ],
+      "upsc_application": [
+        "Map routes and distinguish influence from direct political control."
+      ],
+      "caution": "Avoid describing Asian societies as passive recipients of Indian culture.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with cultural interaction with asian countries."
+    },
+    {
+      "chapter": 31,
+      "title": "From Ancient to Medieval",
+      "page": 287,
+      "cluster": "Early Medieval Transitions",
+      "central_idea": "From ancient to medieval: transition",
+      "key_points": [
+        "Political fragmentation, regional states, agrarian change, land grants and new social formations contributed to transition.",
+        "There was no single date or uniform process marking the end of ancient India.",
+        "Continuities coexisted with institutional and cultural change."
+      ],
+      "revision_anchors": [
+        "Regionalisation and changing political authority",
+        "Land grants, temples, agrarian expansion and social groups",
+        "Periodisation and historiographical debate"
+      ],
+      "upsc_application": [
+        "Write transition as a process, not a sudden collapse."
+      ],
+      "caution": "Avoid rigid period boundaries and simplistic “decline” narratives.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with from ancient to medieval."
+    },
+    {
+      "chapter": 32,
+      "title": "Sequence of Social Changes",
+      "page": 299,
+      "cluster": "Early Medieval Transitions",
+      "central_idea": "Sequence of social changes",
+      "key_points": [
+        "Social change involved evolving relations among varna, jati, occupations, landholding, gender and religious communities.",
+        "Textual norms and lived social realities did not always coincide.",
+        "Regional histories and inscriptions are essential to avoid a single all-India model."
+      ],
+      "revision_anchors": [
+        "Tribe-to-caste processes; occupational groups",
+        "Land grants and intermediaries; rural hierarchy",
+        "Gender, family, property and religious movements"
+      ],
+      "upsc_application": [
+        "Track social change across periods and regions; use evidence carefully."
+      ],
+      "caution": "Do not treat caste as static or identical across regions and centuries.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with sequence of social changes."
+    },
+    {
+      "chapter": 33,
+      "title": "Legacy of Science and Civilization",
+      "page": 307,
+      "cluster": "Culture & Knowledge",
+      "central_idea": "Legacy of science and civilisation",
+      "key_points": [
+        "Ancient knowledge traditions included mathematics, astronomy, medicine, metallurgy, linguistics and other fields.",
+        "Scientific knowledge developed through observation, calculation, craft practice, debate and transmission.",
+        "Claims about inventions and priority require careful dating and source criticism."
+      ],
+      "revision_anchors": [
+        "Mathematics and astronomy; place-value and zero traditions",
+        "Medicine, surgery, metallurgy and material technologies",
+        "Knowledge institutions, texts and cross-cultural transmission"
+      ],
+      "upsc_application": [
+        "Connect knowledge systems with patrons, practitioners, material needs and exchange."
+      ],
+      "caution": "Avoid exaggerated civilisational claims; distinguish attested achievements from later attributions.",
+      "source_note": "Chapter title/page mapped from uploaded Sharma PDF contents; this revision sheet is an original UPSC-oriented synthesis to guide reading, not a verbatim or exhaustive transcription.",
+      "mains_prompt": "Discuss the major historical processes and evidence associated with legacy of science and civilization."
+    }
+  ],
+  "study_system": {
+    "coverage_note": "Chapter sheets cover all 33 chapters as revision scaffolds. Chapter 13 has been checked against the uploaded PDF text; the other chapter sheets are original study synthesis aligned to the book chapter map and should be read with the corresponding source chapter. They are not represented as full transcriptions.",
+    "practice_note": "Practice questions are original unless explicitly listed in the PYQ index. The PYQ index is a curated starter set, not exhaustive.",
+    "official_sources": [
+      "https://www.upsc.gov.in/exam-documents/question-papers/",
+      "https://www.asi.nic.in/",
+      "https://whc.unesco.org/en/list/"
+    ]
+  }
+}
