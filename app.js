@@ -11,34 +11,43 @@ function renderNoteSheet(num){
  let n=DATA.chapter_notes.find(x=>x.chapter===Number(num))||DATA.chapter_notes[0];
  let chapter=DATA.chapters.find(x=>x.number===n.chapter)||{};
  $('#sheetSelect').value=String(n.chapter);renderSheetNav();
- const esc=escapeHTML;
- const asText=x=>Array.isArray(x)?x.join(' '):(x||'');
- const sectionCards=(n.subheadings||chapter.subheadings||[]).map((heading,i)=>{
-   const detail=n.subheading_notes?.[heading];
-   const points=n.subheading_points?.[heading]||[];
-   const content=detail?`<ul>${detail.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:
-     points.length?`<ul>${points.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:
-     `<p class="section-focus">Study this book subheading in sequence: identify its key terms, evidence, chronology, historical process and UPSC significance. Use the guided lesson and evidence links below to deepen this section.</p>`;
+ const esc=escapeHTML, asText=x=>Array.isArray(x)?x.join(' '):(x||'');
+ const headings=n.subheadings||chapter.subheadings||[];
+ const allPoints=n.key_points||[];
+ const used=new Set();
+ const sectionCards=headings.map((heading,i)=>{
+   let notes=n.subheading_notes?.[heading]||n.subheading_points?.[heading]||[];
+   // If the subheading has no dedicated note yet, use the closest unused chapter-level point.
+   if(!notes.length){
+     const words=heading.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w.length>3);
+     const ranked=allPoints.map((p,j)=>({p,j,score:words.filter(w=>p.toLowerCase().includes(w)).length}))
+       .filter(x=>!used.has(x.j)).sort((a,b)=>b.score-a.score);
+     if(ranked.length && ranked[0].score>0){notes=[ranked[0].p];used.add(ranked[0].j);}
+   }
+   if(!notes.length && i===0 && n.central_idea) notes=[n.central_idea+'.'];
+   const content=notes.length?`<ul>${notes.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:
+     `<p class="note-gap">This subheading is present in the source's chapter structure. Its detailed explanatory note has not yet been independently extracted from the scanned chapter.</p>`;
    return `<article class="subheading-card ${['lavender','mint','peach','yellow','blue','rose'][i%6]}"><div class="subheading-card-head"><span>${String(i+1).padStart(2,'0')}</span><h3>${esc(heading)}</h3></div>${content}</article>`;
  }).join('');
  const appText=asText(n.upsc_application);
+ const imgSrc=`assets/chapter-visuals/ch${String(n.chapter).padStart(2,'0')}.svg`;
  $('#noteSheet').innerHTML=`
  <div class="poster-head">
   <div class="poster-book">R. S. SHARMA · INDIA'S ANCIENT PAST</div>
   <div class="poster-title-row"><span class="poster-chapter">CHAPTER ${String(n.chapter).padStart(2,'0')}</span><h2>${esc(n.title)}</h2><span class="poster-mark">✦</span></div>
   <div class="poster-meta"><span>${esc(n.cluster)}</span><span>BOOK PAGE ${n.page} ONWARDS</span><span>UPSC CSE · GS PAPER I</span></div>
  </div>
- <div class="chapter-sheet-intro"><b>CHAPTER OVERVIEW</b><p>${esc(n.central_idea)}. ${esc(chapter.study_question||'Understand the sequence of developments and the evidence used to reconstruct this period.')}</p></div>
- <div class="subheading-sheet-title"><span>BOOK-ORDERED CONTENT</span><small>${(n.subheadings||chapter.subheadings||[]).length} SUBHEADINGS · SAME SEQUENCE AS THE BOOK</small></div>
+ <figure class="chapter-visual"><img src="${imgSrc}" alt="Visual overview of chapter ${n.chapter}: ${esc(n.title)}"><figcaption>Visual overview · the first subheadings in the chapter's original sequence. Conceptual illustration, not a geographical map.</figcaption></figure>
+ <div class="chapter-sheet-intro"><b>CHAPTER NOTES</b><p>${esc(n.central_idea)}. ${esc(chapter.study_question||'')}</p></div>
+ <div class="subheading-sheet-title"><span>DETAILED NOTES BY BOOK SUBHEADING</span><small>${headings.length} SUBHEADINGS · ORIGINAL BOOK ORDER</small></div>
  <div class="subheading-sheet-grid">${sectionCards}</div>
  <div class="chapter-sheet-bottom-grid">
-  <section class="sheet-summary-card peach"><h3>REVISION ANCHORS</h3><ul>${(n.revision_anchors||[]).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>
-  <section class="sheet-summary-card rose"><h3>UPSC APPLICATION & MAINS PRACTICE</h3><p>${esc(appText)}</p><div class="poster-callout"><b>MAINS PRACTICE</b><p>${esc(n.mains_prompt||'Analyse the major historical processes discussed in this chapter.')}</p></div></section>
-  <section class="sheet-summary-card lilac"><h3>INTERPRETIVE CAUTION</h3><p>${esc(n.caution)}</p></section>
-  <section class="sheet-summary-card plain"><h3>ACTIVE RECALL</h3><ol><li>Explain the chapter in its own subheading sequence.</li><li>Recall three important facts, sites, texts or terms.</li><li>Connect this chapter with one earlier and one later development.</li><li>Frame one statement-based Prelims question and one 150-word Mains answer.</li></ol></section>
+  <section class="sheet-summary-card peach"><h3>IMPORTANT FACTS & REVISION POINTS</h3><ul>${allPoints.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${(n.revision_anchors||[]).length?`<h4>KEY TERMS / CONNECTIONS</h4><ul>${n.revision_anchors.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</section>
+  <section class="sheet-summary-card rose"><h3>UPSC RELEVANCE</h3><p>${esc(appText)}</p><div class="poster-callout"><b>MAINS PRACTICE</b><p>${esc(n.mains_prompt||'Analyse the historical processes discussed in this chapter.')}</p></div></section>
+  <section class="sheet-summary-card lilac"><h3>HISTORICAL CAUTION</h3><p>${esc(n.caution)}</p></section>
  </div>
- <div class="poster-footer"><span>ANCIENT INDIA · CHAPTER-WISE VISUAL REVISION</span><b>CH ${String(n.chapter).padStart(2,'0')} / 33</b><span>SUBHEADINGS TRANSCRIBED FROM THE UPLOADED BOOK'S CONTENTS</span></div>
- <div class="sheet-source">${esc(n.source_note||'Use the corresponding chapter in R.S. Sharma as the primary reading reference.')} The chapter subheading sequence follows the uploaded book's Contents pages; explanatory notes are a UPSC-oriented synthesis and should be checked against primary evidence where interpretations are debated.</div>`;
+ <div class="poster-footer"><span>ANCIENT INDIA · CHAPTER-WISE NOTES</span><b>CH ${String(n.chapter).padStart(2,'0')} / 33</b><span>BOOK-ORDERED SUBHEADINGS</span></div>
+ <div class="sheet-source">${esc(n.source_note||'Chapter heading and page reference mapped from the uploaded R.S. Sharma book.')}</div>`;
 }
 function initSheets(){let sel=$('#sheetSelect');sel.innerHTML=DATA.chapter_notes.map(n=>`<option value="${n.chapter}">Chapter ${String(n.chapter).padStart(2,'0')} · ${escapeHTML(n.title)}</option>`).join('');sel.addEventListener('change',()=>renderNoteSheet(sel.value));$('#sheetSearch').addEventListener('input',renderSheetNav);$('#sheetNav').addEventListener('click',e=>{let b=e.target.closest('[data-sheet]');if(b)renderNoteSheet(b.dataset.sheet)});$('#printSheet').addEventListener('click',()=>window.print());renderNoteSheet(1);}
 
