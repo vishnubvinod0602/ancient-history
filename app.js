@@ -7,7 +7,42 @@ document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=
 function fillSelect(sel,values,allLabel){sel.innerHTML=`<option value="all">${allLabel}</option>`+values.map(v=>`<option>${escapeHTML(v)}</option>`).join("")}
 
 function renderSheetNav(){let q=($('#sheetSearch').value||'').toLowerCase();let rows=DATA.chapter_notes.filter(n=>`${n.chapter} ${n.title} ${n.central_idea} ${n.cluster} ${n.key_points.join(' ')}`.toLowerCase().includes(q));$('#sheetNav').innerHTML=rows.map(n=>`<button class="sheet-nav-btn ${Number($('#sheetSelect').value||1)===n.chapter?'selected':''}" data-sheet="${n.chapter}"><span>CH ${String(n.chapter).padStart(2,'0')}</span><b>${escapeHTML(n.title)}</b></button>`).join('');}
-function renderNoteSheet(num){let n=DATA.chapter_notes.find(x=>x.chapter===Number(num))||DATA.chapter_notes[0];$('#sheetSelect').value=String(n.chapter);renderSheetNav();$('#noteSheet').innerHTML=`<div class="sheet-top"><div class="sheet-book">R. S. SHARMA · INDIA'S ANCIENT PAST</div><div class="sheet-chapter">CHAPTER ${String(n.chapter).padStart(2,'0')}</div><h2>${escapeHTML(n.title)}</h2><div class="sheet-meta"><span>${escapeHTML(n.cluster)}</span><span>Printed page ${n.page} onwards</span><span>UPSC CSE · GS I</span></div></div><div class="sheet-grid"><section class="sheet-block lavender"><h3>01 · CENTRAL IDEA</h3><p>${escapeHTML(n.central_idea)}</p>${n.key_points.slice(0,3).map(x=>`<p class="sheet-bullet">• ${escapeHTML(x)}</p>`).join('')}</section><section class="sheet-block mint"><h3>02 · KEY CONCEPTS & FACTS</h3>${n.key_points.slice(3).map(x=>`<p class="sheet-bullet">• ${escapeHTML(x)}</p>`).join('')||'<p>Use the central idea and chapter text to build the concept map.</p>'}</section><section class="sheet-block peach"><h3>03 · REVISION ANCHORS</h3>${n.revision_anchors.map((x,i)=>`<p class="sheet-bullet"><b>${i+1}.</b> ${escapeHTML(x)}</p>`).join('')}</section><section class="sheet-block yellow"><h3>04 · UPSC APPLICATION</h3><p>${escapeHTML(n.upsc_application)}</p><div class="sheet-question"><b>Mains practice prompt</b><p>${escapeHTML(n.mains_prompt||"Analyse the historical processes in this chapter.")}</p></div></section><section class="sheet-block rose"><h3>05 · CAUTION / DO NOT OVERSTATE</h3><p>${escapeHTML(n.caution)}</p></section><section class="sheet-block plain"><h3>06 · ACTIVE RECALL</h3><ol><li>Write the chapter’s central historical process in two lines.</li><li>List three facts, sites, texts or terms you must remember.</li><li>Connect this chapter to one earlier and one later chapter.</li><li>Frame one 150-word Mains question and one statement-based Prelims question.</li></ol></section></div><div class="sheet-bottom"><span>ANCIENT INDIA · PERSONAL REVISION SHEET</span><span>CH ${String(n.chapter).padStart(2,'0')} / 33</span></div><div class="sheet-source">${escapeHTML(n.source_note)}</div>`;}
+function renderNoteSheet(num){
+ let n=DATA.chapter_notes.find(x=>x.chapter===Number(num))||DATA.chapter_notes[0];
+ $('#sheetSelect').value=String(n.chapter);renderSheetNav();
+ const bullets=arr=>(arr||[]).map(x=>`<li>${escapeHTML(x)}</li>`).join('');
+ const points=n.key_points||[], anchors=n.revision_anchors||[];
+ const split=Math.ceil(points.length/2), first=points.slice(0,split), second=points.slice(split);
+ const appText=Array.isArray(n.upsc_application)?n.upsc_application.join(' '):(n.upsc_application||'');
+ const dateMatches=[...new Set((points.join(' ')+' '+anchors.join(' ')).match(/(?:c\.?\s*)?\d{1,4}(?:–|-|\s?to\s?\d{1,4})?\s*(?:BCE|BC|CE|AD)|(?:second|first|mid|late|early)\s+(?:half|century|millennium)[^,;.]{0,30}/gi)||[])];
+ const timeline=dateMatches.slice(0,7);
+ const card=(num,title,cls,body,icon)=>`<section class="infocard ${cls}"><div class="infocard-head"><span class="infocard-num">${num}</span><h3>${title}</h3><span class="infocard-icon">${icon}</span></div><div class="infocard-body">${body}</div></section>`;
+ const list=(arr)=>`<ul class="infocard-list">${bullets(arr)}</ul>`;
+ $('#noteSheet').innerHTML=`
+ <div class="poster-head">
+  <div class="poster-book">R. S. SHARMA · INDIA'S ANCIENT PAST</div>
+  <div class="poster-title-row"><span class="poster-chapter">CHAPTER ${String(n.chapter).padStart(2,'0')}</span><h2>${escapeHTML(n.title)}</h2><span class="poster-mark">✦</span></div>
+  <div class="poster-meta"><span>${escapeHTML(n.cluster)}</span><span>BOOK PAGE ${n.page} ONWARDS</span><span>UPSC CSE · GS PAPER I</span></div>
+ </div>
+ <div class="poster-layout">
+  <div class="poster-column">
+   ${card('01','CENTRAL IDEA','lavender',`<p class="poster-lead">${escapeHTML(n.central_idea)}</p><p class="poster-small">The central historical question: what changed, where, and through which processes?</p>`,'✦')}
+   ${card('02','KEY DEVELOPMENTS','mint',list(first),'✎')}
+   ${card('03','REVISION ANCHORS','peach',list(anchors),'⌁')}
+  </div>
+  <div class="poster-column">
+   ${card('04','FURTHER DEVELOPMENTS & FACTS','yellow',list(second.length?second:points.slice(0,3)),'◈')}
+   ${card('05','CHRONOLOGY / TIME MARKERS','blue',timeline.length?`<ol class="poster-timeline">${timeline.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ol>`:`<p>Use the chapter's dated references and sequence of developments. Do not assign a date where the source does not provide one.</p>`,'◷')}
+   ${card('06','UPSC CONNECTION','rose',`<p>${escapeHTML(appText)}</p><div class="poster-callout"><b>MAINS PRACTICE</b><p>${escapeHTML(n.mains_prompt||'Analyse the major historical processes discussed in this chapter.')}</p></div>`,'✍')}
+  </div>
+  <div class="poster-column">
+   ${card('07','INTERPRETIVE CAUTION','lilac',`<p>${escapeHTML(n.caution)}</p>`,'⚑')}
+   ${card('08','ACTIVE RECALL','plain',`<ol class="poster-recall"><li>State the chapter's central historical process in two lines.</li><li>Recall three important facts, sites, texts or terms.</li><li>Connect this chapter with one earlier and one later development.</li><li>Frame one statement-based Prelims question.</li></ol>`,'✎')}
+   ${card('09','SOURCE NOTE','plain',`<p>${escapeHTML(n.source_note||'Use the corresponding chapter in R.S. Sharma as the primary reading reference.')}</p>`,'▤')}
+  </div>
+ </div>
+ <div class="poster-footer"><span>ANCIENT INDIA · CHAPTER-WISE VISUAL REVISION</span><b>CH ${String(n.chapter).padStart(2,'0')} / 33</b><span>VERIFY DATES & INTERPRETATIONS AGAINST THE SOURCE</span></div>`;
+}
 function initSheets(){let sel=$('#sheetSelect');sel.innerHTML=DATA.chapter_notes.map(n=>`<option value="${n.chapter}">Chapter ${String(n.chapter).padStart(2,'0')} · ${escapeHTML(n.title)}</option>`).join('');sel.addEventListener('change',()=>renderNoteSheet(sel.value));$('#sheetSearch').addEventListener('input',renderSheetNav);$('#sheetNav').addEventListener('click',e=>{let b=e.target.closest('[data-sheet]');if(b)renderNoteSheet(b.dataset.sheet)});$('#printSheet').addEventListener('click',()=>window.print());renderNoteSheet(1);}
 
 function renderChronology(){let q=$("#chronSearch").value.toLowerCase(),f=$("#chronFilter").value;let rows=DATA.periods.filter(p=>(f==="all"||p.phase===f)&&JSON.stringify(p).toLowerCase().includes(q));$("#timeline").innerHTML=rows.map(p=>`<article class="time-event"><div class="date">${escapeHTML(p.date)} · ${escapeHTML(p.phase)}</div><h3>${escapeHTML(p.label)}</h3><p>${escapeHTML(p.summary)}</p><details><summary>Questions to investigate</summary><ul>${p.questions.map(x=>`<li>${escapeHTML(x)}</li>`).join("")}</ul></details></article>`).join("")||'<p class="muted">No matching period found.</p>'}

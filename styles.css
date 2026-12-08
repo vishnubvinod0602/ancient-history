@@ -39,3 +39,61 @@
 /* Handwritten-study aesthetic inspired by the user's reference sheet */
 .sheet-top h2,.sheet-book,.sheet-block h3,.sheet-block p,.sheet-block li,.sheet-question p{font-family:'Segoe Print','Bradley Hand','Comic Sans MS',cursive, sans-serif}
 .sheet-top h2{font-weight:800;letter-spacing:.01em}.sheet-block h3{font-weight:900}.sheet-block{border-width:1.5px}.sheet-block.lavender h3{color:#7651a2}.sheet-block.mint h3{color:#397b55}.sheet-block.peach h3{color:#a05b2d}.sheet-block.yellow h3{color:#856b18}.sheet-block.rose h3{color:#a44e6c}
+
+
+/* Chapter revision sheets: infographic layout inspired by the user's reference */
+.note-sheet{background:#fffdf7;border:2px solid #eadfcf;border-radius:16px;padding:clamp(12px,1.7vw,24px);box-shadow:0 12px 32px #26352b12;overflow:hidden}
+.note-sheet:before{background-image:radial-gradient(#d9cbb8 0.7px,transparent .7px);background-size:14px 14px;opacity:.16}
+.poster-head{position:relative;z-index:1;margin-bottom:14px;padding:8px 8px 14px;border-bottom:3px solid #e8d6e8;text-align:center}
+.poster-book{display:inline-block;padding:7px 18px;border-radius:7px 18px 7px 18px;background:#f4dff0;color:#65436d;font:800 14px 'Segoe Print','Comic Sans MS',cursive;transform:rotate(-1deg)}
+.poster-title-row{display:flex;align-items:center;justify-content:center;gap:14px;margin:9px auto 8px;max-width:1200px}
+.poster-chapter{flex:0 0 auto;border:2px solid #9a70ad;border-radius:11px;background:#f5e8fa;padding:7px 12px;font:900 12px 'Segoe Print','Comic Sans MS',cursive}
+.poster-title-row h2{margin:0;color:#1e2026;font:900 clamp(22px,3.2vw,39px)/1.12 'Segoe Print','Bradley Hand','Comic Sans MS',cursive;letter-spacing:.01em}
+.poster-mark{font-size:27px;color:#c18d3d}
+.poster-meta{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.poster-meta span{border:1px solid #e5dfd4;border-radius:20px;background:#fff;padding:5px 10px;color:#59645d;font:800 10px 'Segoe Print','Comic Sans MS',cursive;letter-spacing:.04em}
+.poster-layout{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.poster-column{display:grid;gap:12px;align-content:start;min-width:0}
+.infocard{border:1.7px solid #d8d4ce;border-radius:15px;padding:10px 12px 12px;min-width:0;box-shadow:0 2px 0 #00000008;break-inside:avoid}
+.infocard.lavender{background:#f3eafa;border-color:#cdb5e4}
+.infocard.mint{background:#eaf6ec;border-color:#a9d5b2}
+.infocard.peach{background:#fff0df;border-color:#edc89e}
+.infocard.yellow{background:#fff8d9;border-color:#e8d68b}
+.infocard.blue{background:#eaf2fb;border-color:#b7cbe8}
+.infocard.rose{background:#fceaf0;border-color:#e5b9c8}
+.infocard.lilac{background:#f2efff;border-color:#c9c0ec}
+.infocard.plain{background:#fffefa;border-color:#dcd8cf}
+.infocard-head{display:flex;align-items:center;gap:8px;margin:-2px -2px 9px;padding-bottom:7px;border-bottom:1px dashed #77777755}
+.infocard-num{display:grid;place-items:center;flex:0 0 30px;height:30px;border:2px solid currentColor;border-radius:50%;font:900 12px 'Segoe Print','Comic Sans MS',cursive;background:#ffffff9c}
+.infocard h3{margin:0;flex:1;color:#252b2a;font:900 clamp(12px,1.05vw,15px)/1.2 'Segoe Print','Bradley Hand','Comic Sans MS',cursive;letter-spacing:.025em}
+.infocard-icon{font-size:19px;opacity:.75}
+.infocard-body{color:#252b29;font:600 13px/1.42 'Segoe Print','Bradley Hand','Comic Sans MS',cursive}
+.infocard-body p{margin:0 0 8px}
+.infocard-body p:last-child{margin-bottom:0}
+.poster-lead{font-size:15px;font-weight:900}
+.poster-small{font-size:11px;color:#59645d}
+.infocard-list{margin:0;padding-left:18px}
+.infocard-list li{padding-left:1px;margin:0 0 6px}
+.infocard-list li:last-child{margin-bottom:0}
+.poster-timeline{list-style:none;padding:0;margin:0;display:grid;gap:7px}
+.poster-timeline li{position:relative;padding:6px 8px 6px 17px;border-left:3px solid #9271ba;background:#ffffffa6;border-radius:0 8px 8px 0}
+.poster-timeline li:before{content:"";position:absolute;left:-6px;top:11px;width:9px;height:9px;border-radius:50%;background:#8a60b4;border:1px solid white}
+.poster-callout{margin-top:10px;padding:9px 10px;border-left:4px solid #c28c3e;background:#fffdf4;border-radius:5px}
+.poster-callout b{font-size:10px;letter-spacing:.08em}
+.poster-callout p{margin:4px 0 0}
+.poster-recall{margin:0;padding-left:19px}
+.poster-recall li{margin-bottom:6px}
+.poster-footer{position:relative;z-index:1;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:10px;border-top:2px dashed #d6bfdc;color:#725d82;font:900 9px 'Segoe Print','Comic Sans MS',cursive;letter-spacing:.06em}
+@media(max-width:950px){.poster-layout{grid-template-columns:repeat(2,minmax(0,1fr))}.poster-column:last-child{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.poster-layout{grid-template-columns:1fr}.poster-column:last-child{grid-column:auto;grid-template-columns:1fr}.poster-title-row{flex-wrap:wrap}.poster-title-row h2{flex-basis:100%;order:2}.poster-chapter{order:1}.poster-mark{order:1}.infocard-body{font-size:13px}}
+@media print{
+ body{background:#fff!important}
+ .hero,.sidebar,.footer,.page-head,.notes-controls,.sheet-nav,.sheet-footnote,#toast{display:none!important}
+ .app-layout{display:block!important}main{padding:0!important}.view{display:none!important}#notesheets{display:block!important}
+ .note-sheet{box-shadow:none;border:0;border-radius:0;padding:5mm;background:#fffdf7!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .poster-layout{grid-template-columns:repeat(3,minmax(0,1fr));gap:5mm}
+ .poster-column{gap:5mm}.infocard{padding:3mm 3.2mm}
+ .infocard-body{font-size:9pt;line-height:1.3}.infocard h3{font-size:10pt}
+ .poster-title-row h2{font-size:23pt}.poster-book{font-size:10pt}
+ @page{size:A3 landscape;margin:8mm}
+}
